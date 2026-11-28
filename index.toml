@@ -519,7 +519,7 @@ hash = "15156495d47316c909f7ccf140e6b3840004528e0735abc767835c1edd67ee23"
 
 [[files]]
 file = "kubejs/server_scripts/forfeit_borders.js"
-hash = "9fb30198ece63d009fd81f4509ee7fafa4779d7ecf8e6c7804bac7723ca10800"
+hash = "32b05d95c547ca0310ee1317f6ed54635733ff83db3a743540e41a7440919eb1"
 
 [[files]]
 file = "kubejs/server_scripts/forfeit_compasses.js"

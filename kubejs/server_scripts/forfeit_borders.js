@@ -5,7 +5,7 @@
 // /worldborder is no longer the place to change borders: edit this list, upload, `kubejs reload server-scripts`.
 // Keep each border at least 128 blocks inside the pre-generated area. Sizes are full widths in blocks, centred on 0,0.
 const FORFEIT_BORDERS = {
-  'minecraft:overworld': 6000,           // ±3000; pre-generated to ±5000
+  'minecraft:overworld': 10000,          // ±5000 (Rob, 2026-11-28); pre-generated to ±5000+
   'minecraft:the_nether': 4000,          // ±2000; pre-generated to ±2176
   'minecraft:the_end': 6000,             // ±3000; pre-generating to ±3200 (24 Nov); no way in yet
   'aether:the_aether': 4000,             // ±2000; pre-generated to ±2176
