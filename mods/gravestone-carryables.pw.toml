@@ -1,0 +1,13 @@
+name = "Gravestone Carryables"
+filename = "gravestonecarryables-1.21.1-NeoForge-1.0.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/CrK5oqf1/versions/G4yOX4Yo/gravestonecarryables-1.21.1-NeoForge-1.0.0.jar"
+hash-format = "sha512"
+hash = "17ccfbdce24eabba678560eb56a28675670bdce1fb3979af61af9a5cc25b589292d133c6ec08a1756cc09b8493cff3b2e9508b894eb432f80ce5689e299d843d"
+
+[update]
+[update.modrinth]
+mod-id = "CrK5oqf1"
+version = "G4yOX4Yo"

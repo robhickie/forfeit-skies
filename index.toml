@@ -22,6 +22,10 @@ file = "config/ars_nouveau/glyph_leap.toml"
 hash = "b7b064260c6baa4681eed79c029051834c7b54c57dbe1e15b191bd07dbed8e67"
 
 [[files]]
+file = "config/artifacts/general.toml"
+hash = "89914268eb2411fa4b644ba77da79f558d2b1bca69810004dad1a0589596684a"
+
+[[files]]
 file = "config/betterdays-common.toml"
 hash = "f35963319fa6dbbeed98e28e164043bcf226bec357c02c4f2a6c31edcb55382c"
 
@@ -76,6 +80,10 @@ hash = "52415b656766d03c8988baef7e68df00dd2a7cf674101a8fc45643083e7d3980"
 [[files]]
 file = "kubejs/assets/forfeit/textures/quests/logo.png"
 hash = "b7168fc43ae4a9000a78a128d8edec73155d6e4d2a975faccba0344bf4aca496"
+
+[[files]]
+file = "kubejs/data/accessories/accessories/entity/default.json"
+hash = "d0b4698a41d46a435f4a4ec604575fb2c25392a24b1366ce87111e4416ff34c0"
 
 [[files]]
 file = "kubejs/data/aeronauticsdiscovery/flyover_events/airplane.json"
@@ -192,6 +200,14 @@ hash = "abe2e74280e0ef936f2c06a598fc46364f4b5f49e80441c8b4d268f0bef9fba1"
 [[files]]
 file = "kubejs/data/forbidden_arcanus/neoforge/biome_modifier/add_lost_soul_overworld.json"
 hash = "274ef41dd58e89c672337a35de7100b877d83a58e75bd7df4f4106eae4a74cc4"
+
+[[files]]
+file = "kubejs/data/forfeit/curios/slots/belt.json"
+hash = "087a7aae08678d50353ea52dc199e6075d8d0b170147e0b27b226e1e51ac5cc4"
+
+[[files]]
+file = "kubejs/data/forfeit/curios/slots/ring.json"
+hash = "6d40f2ab03d27e46fc144a06a3e6205198cb8dc5e1f6ed1c0b576ef1dbf65128"
 
 [[files]]
 file = "kubejs/data/forfeit/dimension_physics/overworld.json"
@@ -772,7 +788,7 @@ metafile = true
 
 [[files]]
 file = "mods/baguettelib.pw.toml"
-hash = "b4ab41ad61b509a23ad7ca593475bf0ba88847c2139aed3027c24ef19d8387da"
+hash = "ad964c7bc216dc509aba7cc617456a340e7746565e79d0cd4fab8a4d31ec95ed"
 metafile = true
 
 [[files]]
@@ -1511,13 +1527,13 @@ hash = "6baec0ac505606e2066b5a00a5873cc6895f0ca639a0bfabd74bf408dcf25749"
 metafile = true
 
 [[files]]
-file = "mods/gravestone-mod.pw.toml"
-hash = "d18f1ea4c6c1c2f99f18a8725d11e14c93abd29988df24c967794fc52e9c969c"
+file = "mods/gravestone-carryables.pw.toml"
+hash = "75304c72557dfcb067a5418b06c533253d3b0d117be2e6dca8ae7abe60fd5875"
 metafile = true
 
 [[files]]
-file = "mods/gravestone-x-curios-api-compat.pw.toml"
-hash = "f6d36735114b596ac81664d2e12e3818f5e3121c329c6d30b7433c0d14babcd6"
+file = "mods/gravestone-mod.pw.toml"
+hash = "d18f1ea4c6c1c2f99f18a8725d11e14c93abd29988df24c967794fc52e9c969c"
 metafile = true
 
 [[files]]
