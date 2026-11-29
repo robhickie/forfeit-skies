@@ -772,7 +772,7 @@ metafile = true
 
 [[files]]
 file = "mods/baguettelib.pw.toml"
-hash = "b4ab41ad61b509a23ad7ca593475bf0ba88847c2139aed3027c24ef19d8387da"
+hash = "ad964c7bc216dc509aba7cc617456a340e7746565e79d0cd4fab8a4d31ec95ed"
 metafile = true
 
 [[files]]
@@ -1511,13 +1511,13 @@ hash = "6baec0ac505606e2066b5a00a5873cc6895f0ca639a0bfabd74bf408dcf25749"
 metafile = true
 
 [[files]]
-file = "mods/gravestone-mod.pw.toml"
-hash = "d18f1ea4c6c1c2f99f18a8725d11e14c93abd29988df24c967794fc52e9c969c"
+file = "mods/gravestone-carryables.pw.toml"
+hash = "75304c72557dfcb067a5418b06c533253d3b0d117be2e6dca8ae7abe60fd5875"
 metafile = true
 
 [[files]]
-file = "mods/gravestone-x-curios-api-compat.pw.toml"
-hash = "f6d36735114b596ac81664d2e12e3818f5e3121c329c6d30b7433c0d14babcd6"
+file = "mods/gravestone-mod.pw.toml"
+hash = "d18f1ea4c6c1c2f99f18a8725d11e14c93abd29988df24c967794fc52e9c969c"
 metafile = true
 
 [[files]]
