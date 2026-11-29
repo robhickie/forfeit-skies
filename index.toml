@@ -206,6 +206,10 @@ file = "kubejs/data/forfeit/curios/slots/belt.json"
 hash = "087a7aae08678d50353ea52dc199e6075d8d0b170147e0b27b226e1e51ac5cc4"
 
 [[files]]
+file = "kubejs/data/forfeit/curios/slots/ring.json"
+hash = "6d40f2ab03d27e46fc144a06a3e6205198cb8dc5e1f6ed1c0b576ef1dbf65128"
+
+[[files]]
 file = "kubejs/data/forfeit/dimension_physics/overworld.json"
 hash = "48e156da032ef8e7612522c52632a5cec02413bccb565c6bfdaffb5342b40167"
 
