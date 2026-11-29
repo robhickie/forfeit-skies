@@ -1351,6 +1351,11 @@ hash = "a94fc065cf1183dfc804a1592aa02a035a5ac7177f6e1c34f555b5c369b8d469"
 metafile = true
 
 [[files]]
+file = "mods/emi.pw.toml"
+hash = "67bb77eae0b644960be3b1074178ceb5d54facbb42f326981b9d94625238a54a"
+metafile = true
+
+[[files]]
 file = "mods/enchanted-witchcraft.pw.toml"
 hash = "4a082b19098f0cfac6bf8b65fa154e1e06ecb5cd7b6636942e2d373d72f00253"
 metafile = true
