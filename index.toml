@@ -34,10 +34,6 @@ file = "config/carryon-common.toml"
 hash = "ab0d5f2234aec2266b7ce6f9d772623b29924649015d261f95871153906c2f1c"
 
 [[files]]
-file = "config/enhancedcelestials2core/translations.json"
-hash = "ca187fe5c82c892b512d33479b28c0ade281734322ad2261732654cb3fb52d88"
-
-[[files]]
 file = "config/integrateddynamics-common.toml"
 hash = "d416445d5ce82b27037f039521accbdfda1acdb3189f15a4b46f71fa7d294990"
 
@@ -192,14 +188,6 @@ hash = "e7ea8f5ff5090df9ae173f88b30ebec5066a23c1ab226dd80a34321d61fe9dd7"
 [[files]]
 file = "kubejs/data/ctov/lithostitched/worldgen_modifier/waystone/taiga_fortified.json"
 hash = "e7ea8f5ff5090df9ae173f88b30ebec5066a23c1ab226dd80a34321d61fe9dd7"
-
-[[files]]
-file = "kubejs/data/enhancedcelestials2defaultlunarevents/enhancedcelestials2core/lunar/event_modifier/blood_moon_spawn_category_multiplier.json"
-hash = "abe2e74280e0ef936f2c06a598fc46364f4b5f49e80441c8b4d268f0bef9fba1"
-
-[[files]]
-file = "kubejs/data/enhancedcelestials2defaultlunarevents/enhancedcelestials2core/lunar/event_modifier/super_blood_moon_spawn_category_multiplier.json"
-hash = "abe2e74280e0ef936f2c06a598fc46364f4b5f49e80441c8b4d268f0bef9fba1"
 
 [[files]]
 file = "kubejs/data/forbidden_arcanus/neoforge/biome_modifier/add_lost_soul_overworld.json"
@@ -1265,11 +1253,6 @@ hash = "889550f7ad859134158d39e2c21a2240aef67b6f32f7514be91b6611a3ff3acb"
 metafile = true
 
 [[files]]
-file = "mods/data-anchor.pw.toml"
-hash = "d025359648bc99d4eec57a159fe07ba3638c519a7b568b414041fe15fb196066"
-metafile = true
-
-[[files]]
 file = "mods/deep-aether.pw.toml"
 hash = "e3211d7d54a7203a183ed3b453be5dd52d27f389dbef26dd7e769f20e1dea81f"
 metafile = true
@@ -1377,16 +1360,6 @@ metafile = true
 [[files]]
 file = "mods/ends-delight.pw.toml"
 hash = "03a2f273597c1d2bef87eaa60af9287d7d54ec68cc0a0d4b5b79e1497b16ad3e"
-metafile = true
-
-[[files]]
-file = "mods/enhanced-celestials-2-core.pw.toml"
-hash = "d8f6c0e0e7c3477ce3f193f7e6cf6e1512b1bb3239c119b3cc0866f18ac6a16c"
-metafile = true
-
-[[files]]
-file = "mods/enhanced-celestials-2-default-lunar-events.pw.toml"
-hash = "631b478954b07af5f974eac7a56bb7fb9cea2454fda79a1d3b8cfff0f5db27cf"
 metafile = true
 
 [[files]]
