@@ -574,6 +574,10 @@ file = "kubejs/server_scripts/forfeit_notrader.js"
 hash = "44ddbe3044c7dabd1d6b8f2be5d0d7e314095043c732c8e1b226d89c7c1c83bb"
 
 [[files]]
+file = "kubejs/server_scripts/forfeit_shipfloor.js"
+hash = "bea2cb4c793a6c2e30e0b0a2a0e6cc8f3c2ce3513707d2228a2ba38fe9ff06ff"
+
+[[files]]
 file = "kubejs/server_scripts/forfeit_shipname.js"
 hash = "4276267357c478058df7ad56d525713fa88ecf9a84e440a17e475b4ec26269de"
 
