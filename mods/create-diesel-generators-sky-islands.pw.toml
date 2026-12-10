@@ -1,0 +1,13 @@
+name = "Create Diesel Generators [Sky Islands]"
+filename = "create_diesel_skyislands-0.0.1-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/dANoQrrF/versions/XHAlA7vp/create_diesel_skyislands-0.0.1-1.21.1.jar"
+hash-format = "sha512"
+hash = "b8e1a9770ce65edff6935ed80edfdf1391b7a6ab8cb3307c8cdaf12595451963807106837a4a08e1e79f6708fc90685be8d9e4e52a2b00586cc161ba22e13fa0"
+
+[update]
+[update.modrinth]
+mod-id = "dANoQrrF"
+version = "XHAlA7vp"
