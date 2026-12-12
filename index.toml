@@ -218,6 +218,14 @@ file = "kubejs/data/forfeit/neoforge/biome_modifier/farm_animals.json"
 hash = "736151649566703e5cc6da07139b1459d7c8ea0b8623b7a74391d97be9f7a2a7"
 
 [[files]]
+file = "kubejs/data/forfeit/neoforge/biome_modifier/no_miners.json"
+hash = "252578001dc4664244f8a94ed250e250644e0baff10502e302a3cdd99361da56"
+
+[[files]]
+file = "kubejs/data/forfeit/neoforge/biome_modifier/no_whales.json"
+hash = "8ff1a81b1be68e4611a54ad2e14a7a5a911423ae5e3de2728bc82c96a63bf69b"
+
+[[files]]
 file = "kubejs/data/forfeit/neoforge/biome_modifier/sky_ores.json"
 hash = "9f104451335f9a0340e6253f01aabb2297885e1d6fc305a3cf1c12e71b9356fe"
 
@@ -566,8 +574,16 @@ file = "kubejs/server_scripts/forfeit_modbook.js"
 hash = "5221a7ff3079bbcce2cc9431efc8245eadb3d77b093c07624bbea4f97207b02b"
 
 [[files]]
+file = "kubejs/server_scripts/forfeit_nominers.js"
+hash = "1102f32b8a80ad0472abbd6c47305585f20c2e25e76458a690d70f96bc08e366"
+
+[[files]]
 file = "kubejs/server_scripts/forfeit_notrader.js"
 hash = "44ddbe3044c7dabd1d6b8f2be5d0d7e314095043c732c8e1b226d89c7c1c83bb"
+
+[[files]]
+file = "kubejs/server_scripts/forfeit_nowhales.js"
+hash = "5f55f3946bcdc121f96d4690aeb412797cb8bd9b5f34934661d251bfcc950e05"
 
 [[files]]
 file = "kubejs/server_scripts/forfeit_shipfloor.js"
