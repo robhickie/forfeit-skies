@@ -34,6 +34,14 @@ file = "config/carryon-common.toml"
 hash = "ab0d5f2234aec2266b7ce6f9d772623b29924649015d261f95871153906c2f1c"
 
 [[files]]
+file = "config/catalyst-client.toml"
+hash = "0505c8e72eb875b699c2ebb36c5cafee04d678fa176defdfe8591537f072ef8b"
+
+[[files]]
+file = "config/fml.toml"
+hash = "d51a853bdb3bf01202850de11dce611df686e5e9d6793b885e545026ff071126"
+
+[[files]]
 file = "config/integrateddynamics-common.toml"
 hash = "d416445d5ce82b27037f039521accbdfda1acdb3189f15a4b46f71fa7d294990"
 
