@@ -586,6 +586,10 @@ file = "kubejs/server_scripts/forfeit_nominers.js"
 hash = "1102f32b8a80ad0472abbd6c47305585f20c2e25e76458a690d70f96bc08e366"
 
 [[files]]
+file = "kubejs/server_scripts/forfeit_norain.js"
+hash = "75c5fc7b3660aec2dae5efa5f80d307d3a9c0433fcced54ba4d2c61263b49e7e"
+
+[[files]]
 file = "kubejs/server_scripts/forfeit_notrader.js"
 hash = "44ddbe3044c7dabd1d6b8f2be5d0d7e314095043c732c8e1b226d89c7c1c83bb"
 
