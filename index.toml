@@ -530,6 +530,10 @@ file = "kubejs/data/kaisyn/worldgen/template_pool/village/modded/waystones/wayst
 hash = "589962a40638b7fd8bd260f3c6c9b31b5996872f2223b963890a531cd9058fe6"
 
 [[files]]
+file = "kubejs/data/sable/tags/block/fragile.json"
+hash = "bef4d172fc1bfb34d342e79090726c4a0c272dd404783c3ea022b992e0e0415e"
+
+[[files]]
 file = "kubejs/data/vampirism/neoforge/biome_modifier/spawn/advanced_vampire_spawns.json"
 hash = "20e75b710857e1ab945f3933c73c5aac53eeda5c5ce0192308869618451b24bf"
 
@@ -896,11 +900,6 @@ metafile = true
 [[files]]
 file = "mods/building-gadgets.pw.toml"
 hash = "2ddd7b954c4a91910405e392b07f059c010dd092e9da096f381e925595ce741f"
-metafile = true
-
-[[files]]
-file = "mods/c2me-neoforge.pw.toml"
-hash = "3c7de73ca8cb2e2eddda71d98cc07d29af70d5f8832fb572e2c1b8d2a4ebc720"
 metafile = true
 
 [[files]]
