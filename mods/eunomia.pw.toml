@@ -1,0 +1,13 @@
+name = "Eunomia"
+filename = "eunomia-neoforge-0.3.19+mc-1.21.0-1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/BvzQw4wL/versions/pWbEGTtT/eunomia-neoforge-0.3.19%2Bmc-1.21.0-1.jar"
+hash-format = "sha512"
+hash = "fe786b4a27a6da5947a2fdb7c138621167397127ba88ce57dd914e81eddb1325a196fd58f44f862da64c54ff0cd4a6c5e1364857555a99127ded848ea7322b39"
+
+[update]
+[update.modrinth]
+mod-id = "BvzQw4wL"
+version = "pWbEGTtT"
