@@ -1,0 +1,6 @@
+{
+  "size": 1,
+  "order": 211,
+  "icon": "forfeit:slot/empty_backtank_slot",
+  "validators": ["curios:tag"]
+}

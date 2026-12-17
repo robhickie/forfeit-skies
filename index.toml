@@ -83,7 +83,7 @@ hash = "ad0faeb216f0c7b68184d81d8a970ae8c818f692ba803ad21c71af679640ec16"
 
 [[files]]
 file = "kubejs/assets/forfeit/lang/en_us.json"
-hash = "ca3bd4dc63b6a6c85029d32f05b66d81ecff5464878071e9b1fc84a86d814abc"
+hash = "d4ebbb1b44a92bbd97895d68ea09c8027f06b0f03a61113e1a1d6336835e150e"
 
 [[files]]
 file = "kubejs/assets/forfeit/textures/quests/badge.png"
@@ -92,6 +92,10 @@ hash = "52415b656766d03c8988baef7e68df00dd2a7cf674101a8fc45643083e7d3980"
 [[files]]
 file = "kubejs/assets/forfeit/textures/quests/logo.png"
 hash = "b7168fc43ae4a9000a78a128d8edec73155d6e4d2a975faccba0344bf4aca496"
+
+[[files]]
+file = "kubejs/assets/forfeit/textures/slot/empty_backtank_slot.png"
+hash = "8c4dd249c27b457e7eb28777da2f457fde74c257f09a78fdbe26241b6d51ff73"
 
 [[files]]
 file = "kubejs/assets/forfeit/textures/slot/empty_fuel_tank_slot.png"
@@ -206,6 +210,10 @@ file = "kubejs/data/ctov/lithostitched/worldgen_modifier/waystone/taiga_fortifie
 hash = "e7ea8f5ff5090df9ae173f88b30ebec5066a23c1ab226dd80a34321d61fe9dd7"
 
 [[files]]
+file = "kubejs/data/curios/tags/item/backtank.json"
+hash = "5f70a4820653b44f6cc66a66526d1b5ff65ed5593ee5cb90e999c4043bb6656a"
+
+[[files]]
 file = "kubejs/data/curios/tags/item/fuel_tank.json"
 hash = "b5d4178ae0c23f80a8b223856bd0558e0ebd2aeec7d5fba35aecbc2726a9dfdb"
 
@@ -222,8 +230,16 @@ file = "kubejs/data/forbidden_arcanus/neoforge/biome_modifier/add_lost_soul_over
 hash = "274ef41dd58e89c672337a35de7100b877d83a58e75bd7df4f4106eae4a74cc4"
 
 [[files]]
+file = "kubejs/data/forfeit/curios/entities/backtank.json"
+hash = "08c4acfd4c085363a0f74a0a6af516e8525b930d7b320dbebbe3fbe5f86bca53"
+
+[[files]]
 file = "kubejs/data/forfeit/curios/entities/fuel_tank.json"
 hash = "2d0e990844918e49297faefa28ee9ae1d86fc89167deebe0fa4424f90b79307e"
+
+[[files]]
+file = "kubejs/data/forfeit/curios/slots/backtank.json"
+hash = "4cb98480080c275ee635d3180283fb16aa23d2f46a5ec096fc05b4dd39e8c3ff"
 
 [[files]]
 file = "kubejs/data/forfeit/curios/slots/belt.json"
