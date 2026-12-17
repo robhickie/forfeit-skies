@@ -82,12 +82,20 @@ file = "config/vampirism-common.toml"
 hash = "ad0faeb216f0c7b68184d81d8a970ae8c818f692ba803ad21c71af679640ec16"
 
 [[files]]
+file = "kubejs/assets/forfeit/lang/en_us.json"
+hash = "ca3bd4dc63b6a6c85029d32f05b66d81ecff5464878071e9b1fc84a86d814abc"
+
+[[files]]
 file = "kubejs/assets/forfeit/textures/quests/badge.png"
 hash = "52415b656766d03c8988baef7e68df00dd2a7cf674101a8fc45643083e7d3980"
 
 [[files]]
 file = "kubejs/assets/forfeit/textures/quests/logo.png"
 hash = "b7168fc43ae4a9000a78a128d8edec73155d6e4d2a975faccba0344bf4aca496"
+
+[[files]]
+file = "kubejs/assets/forfeit/textures/slot/empty_fuel_tank_slot.png"
+hash = "07e49e983c03a2665a497ef092c635cd976284ee5c98a33c431a668979f34d76"
 
 [[files]]
 file = "kubejs/data/accessories/accessories/entity/default.json"
@@ -198,6 +206,10 @@ file = "kubejs/data/ctov/lithostitched/worldgen_modifier/waystone/taiga_fortifie
 hash = "e7ea8f5ff5090df9ae173f88b30ebec5066a23c1ab226dd80a34321d61fe9dd7"
 
 [[files]]
+file = "kubejs/data/curios/tags/item/fuel_tank.json"
+hash = "b5d4178ae0c23f80a8b223856bd0558e0ebd2aeec7d5fba35aecbc2726a9dfdb"
+
+[[files]]
 file = "kubejs/data/endfight/function/tick.mcfunction"
 hash = "30fefada5006b9062bf7384aabe2694ae1906fff7f4acf3c8fedf2f7e130254a"
 
@@ -210,8 +222,16 @@ file = "kubejs/data/forbidden_arcanus/neoforge/biome_modifier/add_lost_soul_over
 hash = "274ef41dd58e89c672337a35de7100b877d83a58e75bd7df4f4106eae4a74cc4"
 
 [[files]]
+file = "kubejs/data/forfeit/curios/entities/fuel_tank.json"
+hash = "2d0e990844918e49297faefa28ee9ae1d86fc89167deebe0fa4424f90b79307e"
+
+[[files]]
 file = "kubejs/data/forfeit/curios/slots/belt.json"
 hash = "087a7aae08678d50353ea52dc199e6075d8d0b170147e0b27b226e1e51ac5cc4"
+
+[[files]]
+file = "kubejs/data/forfeit/curios/slots/fuel_tank.json"
+hash = "6e4083567b54fc73b8d862dd9f7a38fa2e31dafc1fd1e1e9f0451c2d8d8f60a7"
 
 [[files]]
 file = "kubejs/data/forfeit/curios/slots/ring.json"
@@ -564,6 +584,10 @@ hash = "ea7a1130447edd3c49d0a2078f685aee46ccf06eaf3d812889e732c70b97e385"
 [[files]]
 file = "kubejs/server_scripts/forfeit_flight.js"
 hash = "e6def4ae6ca6dbc6daa287e24f1b9d25557e889d5b05f82c83c21f719aef919c"
+
+[[files]]
+file = "kubejs/server_scripts/forfeit_fueltank.js"
+hash = "aa854e65f92e7074cde475e236e8e844d27b4330b584d300e1028f70e9b8128b"
 
 [[files]]
 file = "kubejs/server_scripts/forfeit_gravexp.js"
