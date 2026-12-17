@@ -1462,11 +1462,6 @@ hash = "e542594c75eddafc1b72baebc82aa65ce2d8d791bc0ace17c731760bf30360b4"
 metafile = true
 
 [[files]]
-file = "mods/eunomia.pw.toml"
-hash = "fa5608d8232819fafca3d4f7dc9aa7f4b01416a20c8c48ec6e374f69466b9a26"
-metafile = true
-
-[[files]]
 file = "mods/explorers-compass.pw.toml"
 hash = "0670ca65c7208aa8211883fae30c935f53cad38196aac46723b10e7bbc695113"
 metafile = true
@@ -2514,11 +2509,6 @@ metafile = true
 [[files]]
 file = "mods/yungs-better-strongholds.pw.toml"
 hash = "03084966c05070b5c4b17cd89234f3c0d813940a2d76b405a6699deac10a0ab8"
-metafile = true
-
-[[files]]
-file = "mods/zannaghs-armor-hider.pw.toml"
-hash = "dd6d17445b1363ca96b1d54738fc7b6555d3b0e525932316743ba0a7bea7a442"
 metafile = true
 
 [[files]]
