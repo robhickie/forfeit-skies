@@ -1503,6 +1503,11 @@ hash = "03494a76b42b1b79e4d36a93317b8e884cafdb7e08f6103ce47ecd4e4df57645"
 metafile = true
 
 [[files]]
+file = "mods/extreme-sound-muffler.pw.toml"
+hash = "3bbeea83eb1425b98ad9c6228631a972d2b51a969cb7e1d2615276dd7b3ff324"
+metafile = true
+
+[[files]]
 file = "mods/familiarslib.pw.toml"
 hash = "f59a5d28c796ad0f4e263d261710632954ca887cba5a892c3487c3480889ff5f"
 metafile = true
