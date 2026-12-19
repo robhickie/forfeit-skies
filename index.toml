@@ -598,6 +598,10 @@ file = "kubejs/server_scripts/forfeit_compasses.js"
 hash = "ea7a1130447edd3c49d0a2078f685aee46ccf06eaf3d812889e732c70b97e385"
 
 [[files]]
+file = "kubejs/server_scripts/forfeit_cosgrave.js"
+hash = "2d2c4e855bb68894a800c6ec604ca521d12370e004d7248cedcff18265f022c7"
+
+[[files]]
 file = "kubejs/server_scripts/forfeit_flight.js"
 hash = "e6def4ae6ca6dbc6daa287e24f1b9d25557e889d5b05f82c83c21f719aef919c"
 
