@@ -223,7 +223,7 @@ hash = "30fefada5006b9062bf7384aabe2694ae1906fff7f4acf3c8fedf2f7e130254a"
 
 [[files]]
 file = "kubejs/data/endfight/function/tick_full.mcfunction"
-hash = "c19d831fb7a97cca4b1f3f48742f92fe71ce8f9d7828dc3ac2ddb1dda4cc94d2"
+hash = "9d6e2ebeec8f89a776f86628c4315856a8c04be9683f05780605b46f4b9c9617"
 
 [[files]]
 file = "kubejs/data/forbidden_arcanus/neoforge/biome_modifier/add_lost_soul_overworld.json"

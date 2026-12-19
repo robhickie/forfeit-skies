@@ -35,3 +35,8 @@ bossbar set minecraft:miniboss players @a[predicate=endfight:end_centre]
 # End Monument Marker needed. Does it exist? If not, spawn one in, and teleport it down
 #execute in minecraft:the_end unless entity @e[tag=monumentMarker] run summon minecraft:armor_stand 0 200 0 {Tags:["monumentMarker"],Marker:1b,Invisible:1}
 execute as @e[tag=monumentMarker] at @s if block ~ ~-1 ~ air run tp ~ ~-1 ~
+
+# Forfeit Skies: load.mcfunction summons a new monumentMarker at every server start, because the End centre isn't loaded
+# then and the existing one can't be seen. They piled up (163 by 2026-12-19, ~half the End's tick time). Keep one, remove the rest.
+execute unless entity @e[type=minecraft:armor_stand,tag=edfKeep] run tag @e[type=minecraft:armor_stand,tag=monumentMarker,limit=1] add edfKeep
+kill @e[type=minecraft:armor_stand,tag=monumentMarker,tag=!edfKeep]
