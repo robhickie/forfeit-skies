@@ -5,6 +5,8 @@
 // Here, on death, each cosmetic stack gets a small marker (slot + owner) in minecraft:custom_data. When a marked
 // item reaches its owner's inventory (grave broken, /restore, picked up off the floor) it goes back into that
 // cosmetic slot if it is empty, and the marker is removed. Anyone else, or a taken slot: marker removed, item stays.
+// Uses the Container methods (getContainerSize/getItem/setItem): the IItemHandler ones (getSlots...) throw
+// AbstractMethodError when called from Rhino.
 const COS_GRAVE_KEY = 'forfeit_cos'
 let $CosGraveApi = null
 let $CosGraveCustomData = null
@@ -43,8 +45,8 @@ EntityEvents.death(event => {
   try {
     let stacks = $CosGraveApi.getCAStacks(p.uuid)
     let marked = 0
-    for (let i = 0; i < stacks.getSlots(); i++) {
-      let st = stacks.getStackInSlot(i)
+    for (let i = 0; i < stacks.getContainerSize(); i++) {
+      let st = stacks.getItem(i)
       if (st.isEmpty()) continue
       $CosGraveCustomData.update($CosGraveComponents.CUSTOM_DATA, st, tag => {
         let m = new $CosGraveCompoundTag()
@@ -59,12 +61,12 @@ EntityEvents.death(event => {
     // they are still in the cosmetic slots: take the marker off again.
     event.server.scheduleInTicks(1, () => {
       let s = $CosGraveApi.getCAStacks(p.uuid)
-      for (let i = 0; i < s.getSlots(); i++) {
-        let st = s.getStackInSlot(i)
+      for (let i = 0; i < s.getContainerSize(); i++) {
+        let st = s.getItem(i)
         if (cosGraveMarker(st)) {
           let copy = st.copy()
           cosGraveStrip(copy)
-          s.setStackInSlot(i, copy)
+          s.setItem(i, copy)
         }
       }
     })
@@ -90,8 +92,8 @@ function cosGraveRestore(player) {
       let mine = m.getString('owner') === uuid
       let copy = st.copy()
       cosGraveStrip(copy)
-      if (mine && slot >= 0 && slot < stacks.getSlots() && stacks.getStackInSlot(slot).isEmpty()) {
-        stacks.setStackInSlot(slot, copy)
+      if (mine && slot >= 0 && slot < stacks.getContainerSize() && stacks.getItem(slot).isEmpty()) {
+        stacks.setItem(slot, copy)
         inv.setItem(i, $CosGraveItemStack.EMPTY)
         back++
       } else {
