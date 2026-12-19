@@ -599,7 +599,7 @@ hash = "ea7a1130447edd3c49d0a2078f685aee46ccf06eaf3d812889e732c70b97e385"
 
 [[files]]
 file = "kubejs/server_scripts/forfeit_cosgrave.js"
-hash = "2d2c4e855bb68894a800c6ec604ca521d12370e004d7248cedcff18265f022c7"
+hash = "92d90f96257d7a2e0ca67ef243e45a0c79cb5ed97d1d70b22b68642948e3a23f"
 
 [[files]]
 file = "kubejs/server_scripts/forfeit_flight.js"
