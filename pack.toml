@@ -1,12 +1,12 @@
 name = "Forfeit Skies"
 author = "robhickie"
-version = "0.13.76"
+version = "0.13.77"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "71da857406174d0d69c704359d058f02683b76a1267f799f89eaebfd3e8234c5"
+hash = "22c49fe3cb49df66d12f942b77b7000f719dba3f8891e0e2887adf574f93de8c"
 
 [versions]
 minecraft = "1.21.1"

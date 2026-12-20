@@ -876,6 +876,11 @@ hash = "f9a8ebfd98f54eca6ce641ab7b6304be2fbee8cf9ae717ac6764e3535ce21538"
 metafile = true
 
 [[files]]
+file = "mods/bad-wither-no-cookie.pw.toml"
+hash = "91c5f289f65efc2e79d2f8592bb5e8fc3784e6b90ebbc0f036c57b4cbbf06c75"
+metafile = true
+
+[[files]]
 file = "mods/baguettelib.pw.toml"
 hash = "ede2c09e1e2c896fe110c967e20dae4447576d57c87157d3f3175de1f1f82719"
 metafile = true
