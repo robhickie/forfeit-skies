@@ -1,13 +1,13 @@
 name = "L2 Library"
-filename = "l2library-3.0.10.jar"
+filename = "l2library-3.0.11.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/4Vh3BQ3F/versions/tmLrL542/l2library-3.0.10.jar"
+url = "https://cdn.modrinth.com/data/4Vh3BQ3F/versions/CqRF7FYB/l2library-3.0.11.jar"
 hash-format = "sha512"
-hash = "8cf6dd51de031644182e945f60596e14b64eb8158cf74b3415acb01b3017f1c3a574a97a3306dd63eca1c0738dfa011ac530f7d7dba18d8d29b5da5f42c396f2"
+hash = "ad37f83facd68c7fdd0ecfff64e83ad5f493c205e3776f5b061a09d52f3167d83080b96df4190bf5d1e2b4b9395f24f7efa2662c3aaf76647342dd69e345eb35"
 
 [update]
 [update.modrinth]
 mod-id = "4Vh3BQ3F"
-version = "tmLrL542"
+version = "CqRF7FYB"

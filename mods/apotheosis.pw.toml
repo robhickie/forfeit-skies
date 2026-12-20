@@ -1,13 +1,13 @@
 name = "Apotheosis"
-filename = "Apotheosis-1.21.1-8.9.0.jar"
+filename = "Apotheosis-1.21.1-8.9.1.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/rqFWfVlz/versions/veL1ccTb/Apotheosis-1.21.1-8.9.0.jar"
+url = "https://cdn.modrinth.com/data/rqFWfVlz/versions/HmPKjBaR/Apotheosis-1.21.1-8.9.1.jar"
 hash-format = "sha512"
-hash = "b3022bc31f4e9f99d298c36486e09cad308d4aa87e2aa65a341809aeca41f0067e744086768884959036a46685d4c0babc4274600884ad8962fe9d080d8ef3ee"
+hash = "6925c115b97c5cd57e62b410167fc576a1f058aaf2c3a25d262bd335ffd2ede65d840d0bcc6ea99d30eb809059f85f530b8db5513aca2ee14c2a04966924e7dd"
 
 [update]
 [update.modrinth]
 mod-id = "rqFWfVlz"
-version = "veL1ccTb"
+version = "HmPKjBaR"

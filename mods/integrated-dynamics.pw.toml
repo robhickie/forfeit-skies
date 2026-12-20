@@ -1,13 +1,13 @@
 name = "Integrated Dynamics"
-filename = "integrateddynamics-1.21.1-neoforge-1.39.1.jar"
+filename = "integrateddynamics-1.21.1-neoforge-1.39.3-2537.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/yYzdQHJI/versions/qimtbFIe/integrateddynamics-1.21.1-neoforge-1.39.1.jar"
+url = "https://cdn.modrinth.com/data/yYzdQHJI/versions/XPMSTQ5n/integrateddynamics-1.21.1-neoforge-1.39.3-2537.jar"
 hash-format = "sha512"
-hash = "720b1d7593f7c40a0b5c68ccc9b65e43ee062554d2c17da813d2650929ce3a5af69f0efa554151f149e45f20af9860910e0b50311a48bbb9bf5cc9bfb8857738"
+hash = "807153683d4f3fbf8a75b9b8af9f634b3a76efb9e445b0d08d79d8b71a0d21dc554ce72a001852c50f637dab0b243ca671dd99a623137dee254ef38b3a7ec90d"
 
 [update]
 [update.modrinth]
 mod-id = "yYzdQHJI"
-version = "qimtbFIe"
+version = "XPMSTQ5n"

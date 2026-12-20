@@ -1,13 +1,13 @@
 name = "[Let's Do] Meadow"
-filename = "letsdo-meadow-neoforge-1.4.10.jar"
+filename = "letsdo-meadow-neoforge-1.4.12.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/ra7o6Sl7/versions/7lmxOKYR/letsdo-meadow-neoforge-1.4.10.jar"
+url = "https://cdn.modrinth.com/data/ra7o6Sl7/versions/UnOdtmGV/letsdo-meadow-neoforge-1.4.12.jar"
 hash-format = "sha512"
-hash = "6f13b65eb9b1305c376af1409466946972830210a591f074d82c858d112de8c0f6fd420727f23b7c3c388b2192d90cd88c343e60e33403846f56e6309b50e40d"
+hash = "2ee8353b05b5f583eee2115c876dcd26593ef2fc8ef7240ac871231640df30a9c0320d5c546d0f5b2802e30c674211dc2773c8868158c404ce317a338e3e35a9"
 
 [update]
 [update.modrinth]
 mod-id = "ra7o6Sl7"
-version = "7lmxOKYR"
+version = "UnOdtmGV"

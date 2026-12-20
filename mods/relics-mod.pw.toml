@@ -1,13 +1,13 @@
 name = "Relics"
-filename = "relics-1.21.1-0.12.11.jar"
+filename = "relics-1.21.1-0.12.14.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/OCJRPujW/versions/vbHeJsI4/relics-1.21.1-0.12.11.jar"
+url = "https://cdn.modrinth.com/data/OCJRPujW/versions/S9OA78Jl/relics-1.21.1-0.12.14.jar"
 hash-format = "sha512"
-hash = "79be8b34655ae5590494120641dfcc48ecee886c210214348d0895725d1a634109e2440da72d6e04e478e657d0e6a47a7286856643205c79cc6bf446ca65474f"
+hash = "2849abb565d028e4a38f9ba53bd646023e46750fd0a3bbfc068354a60273ad9596a8fcefac85bba615e415c8ac28fafc7f17657acebb745067fc038844a4071d"
 
 [update]
 [update.modrinth]
 mod-id = "OCJRPujW"
-version = "vbHeJsI4"
+version = "S9OA78Jl"
