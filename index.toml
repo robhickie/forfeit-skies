@@ -1333,7 +1333,7 @@ metafile = true
 
 [[files]]
 file = "mods/createbetterfps.pw.toml"
-hash = "fc8bd339da642f099cf0c964940e9b69d0059440f0ccd925e800179326b659a8"
+hash = "b48d7a05a72aafa2cf84933cbfe89777e7d64d73c919380a6ae1984f15192736"
 metafile = true
 
 [[files]]
