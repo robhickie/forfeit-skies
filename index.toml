@@ -290,6 +290,10 @@ file = "kubejs/data/forfeit/neoforge/biome_modifier/wilden_taiga.json"
 hash = "533e22f2f95e425ca6bb7112e24308df559adf9ce3616c459a926bd48d1e7efc"
 
 [[files]]
+file = "kubejs/data/forfeit/recipe/no_ai_spawner_rune_minersdelight.json"
+hash = "a6a51f8f8affce368a01169c15d179a4417530fa4661218bb5621a0a163b564f"
+
+[[files]]
 file = "kubejs/data/forfeit/worldgen/configured_feature/sky_arcane_crystal.json"
 hash = "fce0c9c02eac28608135d19ea1a04908ab85aa2d153a370781c288dc9b787db6"
 
