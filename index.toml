@@ -71,7 +71,7 @@ hash = "75a830a8a005a44bbc21b51066d54558f6dd1fa61960e9fedd173ade24913725"
 
 [[files]]
 file = "config/tectonic.json"
-hash = "d039122e14514ec7cd85a3a56ae68dc09c950e0fd0edeca6c3e0fbc054b92ed1"
+hash = "6250b0983c6adc8f40f2bef32025fb96a64328a7a8388583da3cca728bbaf3ac"
 
 [[files]]
 file = "config/terrablender.toml"
@@ -258,6 +258,14 @@ file = "kubejs/data/forfeit/curios/slots/ring.json"
 hash = "6d40f2ab03d27e46fc144a06a3e6205198cb8dc5e1f6ed1c0b576ef1dbf65128"
 
 [[files]]
+file = "kubejs/data/forfeit/dimension/mainland.json"
+hash = "6d3238be7ffe1f1f8229a617895e3024a21f36d16f33fb82fda625cbeb710575"
+
+[[files]]
+file = "kubejs/data/forfeit/dimension_physics/mainland.json"
+hash = "0b22303e19b5efb5d73e25cb69491c39822740f9aa2f9803e8e7dd504979cd4f"
+
+[[files]]
 file = "kubejs/data/forfeit/dimension_physics/overworld.json"
 hash = "48e156da032ef8e7612522c52632a5cec02413bccb565c6bfdaffb5342b40167"
 
@@ -274,14 +282,6 @@ file = "kubejs/data/forfeit/neoforge/biome_modifier/no_whales.json"
 hash = "8ff1a81b1be68e4611a54ad2e14a7a5a911423ae5e3de2728bc82c96a63bf69b"
 
 [[files]]
-file = "kubejs/data/forfeit/neoforge/biome_modifier/sky_ores.json"
-hash = "9f104451335f9a0340e6253f01aabb2297885e1d6fc305a3cf1c12e71b9356fe"
-
-[[files]]
-file = "kubejs/data/forfeit/neoforge/biome_modifier/sky_stones.json"
-hash = "4fc6776b7b28b7d9af4e252718d964a3c684afb06b39a50539fca7d80514cfcb"
-
-[[files]]
 file = "kubejs/data/forfeit/neoforge/biome_modifier/wilden_cold.json"
 hash = "8831484addf78b46674616294df5adf80b08359e5ed68248238a4dee07eb5bba"
 
@@ -296,262 +296,6 @@ hash = "533e22f2f95e425ca6bb7112e24308df559adf9ce3616c459a926bd48d1e7efc"
 [[files]]
 file = "kubejs/data/forfeit/recipe/no_ai_spawner_rune_minersdelight.json"
 hash = "a6a51f8f8affce368a01169c15d179a4417530fa4661218bb5621a0a163b564f"
-
-[[files]]
-file = "kubejs/data/forfeit/worldgen/configured_feature/sky_arcane_crystal.json"
-hash = "fce0c9c02eac28608135d19ea1a04908ab85aa2d153a370781c288dc9b787db6"
-
-[[files]]
-file = "kubejs/data/forfeit/worldgen/configured_feature/sky_arlemite.json"
-hash = "243eb71ca496dbcd207d7c437b5a40c24d48cd134687ec107bfab264e96f09d3"
-
-[[files]]
-file = "kubejs/data/forfeit/worldgen/configured_feature/sky_cthonic_gold.json"
-hash = "e03aba6f8b902e797ddb7f19628e0c4ceec29978e8e1291bdb3b0882ab51e994"
-
-[[files]]
-file = "kubejs/data/forfeit/worldgen/configured_feature/sky_diamond.json"
-hash = "b425b02e4d4aa6cf049ad4154ff97f703756f35275a3a3b3da986a339e6a30f8"
-
-[[files]]
-file = "kubejs/data/forfeit/worldgen/configured_feature/sky_draconium.json"
-hash = "8f68b348292607646132cae8328bcfd7d724c725a051fe7d67e0c41854cf9994"
-
-[[files]]
-file = "kubejs/data/forfeit/worldgen/configured_feature/sky_gold.json"
-hash = "f31018e07105fd1f4c39920aa8c52afc7a2710477536a14a62ec7e35ec4bb196"
-
-[[files]]
-file = "kubejs/data/forfeit/worldgen/configured_feature/sky_ie_nickel.json"
-hash = "7ab1dbea010be5284b9847113bbab3476de60ab80cf0a75afc906ce42d272660"
-
-[[files]]
-file = "kubejs/data/forfeit/worldgen/configured_feature/sky_ie_silver.json"
-hash = "8b68300ff5a4a37186a4692dd660a1be5fb176fa43488be93b9de3a1d2c76521"
-
-[[files]]
-file = "kubejs/data/forfeit/worldgen/configured_feature/sky_ie_uranium.json"
-hash = "01b7c6b0545039d2cb2f66a07e6e9eabafd64114c5748f1cb5fd9f058ac1bb92"
-
-[[files]]
-file = "kubejs/data/forfeit/worldgen/configured_feature/sky_lapis.json"
-hash = "caeb899ea5873e136b2a4d97c978c6d9d2c21e308631840e675b8bc8feeee9ac"
-
-[[files]]
-file = "kubejs/data/forfeit/worldgen/configured_feature/sky_malum_quartz.json"
-hash = "3976a7c95f748684e78bc83ebbbde3d65676c044b7a00ee46272af866f79369c"
-
-[[files]]
-file = "kubejs/data/forfeit/worldgen/configured_feature/sky_mek_fluorite.json"
-hash = "ef163892dcd0271e4012f1a13c507947a7154b492b641d5a2f39c35c9cbd6da9"
-
-[[files]]
-file = "kubejs/data/forfeit/worldgen/configured_feature/sky_mek_uranium.json"
-hash = "8c56bfd7639227529b758be953b0ab2acc770fbbc61bb4be23600a2faab3ddb3"
-
-[[files]]
-file = "kubejs/data/forfeit/worldgen/configured_feature/sky_mithril.json"
-hash = "e1483b4024015c7a678216ce4fa6b196de5699a05a6adad08bda2f92c583ff7b"
-
-[[files]]
-file = "kubejs/data/forfeit/worldgen/configured_feature/sky_platinum.json"
-hash = "f7d724cd9a10ecffc2a2b6842a8f20e925c8a46097a40bf8601866f0908cc3a8"
-
-[[files]]
-file = "kubejs/data/forfeit/worldgen/configured_feature/sky_redstone.json"
-hash = "37b8818031a2422b86db0e4431331347b9facc03813ad9cc26c8a86625c5f9b7"
-
-[[files]]
-file = "kubejs/data/forfeit/worldgen/configured_feature/sky_rupee.json"
-hash = "83e1f6e04b3b232bce32242f8174e56ca8b668bd3faa63089984ae87a8bcfd0b"
-
-[[files]]
-file = "kubejs/data/forfeit/worldgen/configured_feature/sky_stone_andesite.json"
-hash = "9e3b310dfb958d71f40482c6b61dd3880a38b9490c9523c94312e3a2f2914945"
-
-[[files]]
-file = "kubejs/data/forfeit/worldgen/configured_feature/sky_stone_asurine.json"
-hash = "8585a4614eca6e743aed4600f228411985e65b276c166db03a4fbce6e315b398"
-
-[[files]]
-file = "kubejs/data/forfeit/worldgen/configured_feature/sky_stone_calcite.json"
-hash = "50259f78c44769fdcadcdb43ccaa112e30287ee4b12b4b7b247d3616b07b62b1"
-
-[[files]]
-file = "kubejs/data/forfeit/worldgen/configured_feature/sky_stone_create_limestone.json"
-hash = "49e50f8c5aba7c50c60f38ac6a9da1e0259bee22e79a2d7d8555a0bf1df68c8b"
-
-[[files]]
-file = "kubejs/data/forfeit/worldgen/configured_feature/sky_stone_crimsite.json"
-hash = "669d8bb273d3bd4d2d4e728332ca1a59802181c222f24c670d3e3a994298dcab"
-
-[[files]]
-file = "kubejs/data/forfeit/worldgen/configured_feature/sky_stone_diorite.json"
-hash = "5afbab8ac74248c399b77500acc64be12a24b80b774c6b1c564ae398ea01ca90"
-
-[[files]]
-file = "kubejs/data/forfeit/worldgen/configured_feature/sky_stone_granite.json"
-hash = "0b5a6813ddec777d1491996a0a149b9b1db1280cfefeff0df620877fa7d13088"
-
-[[files]]
-file = "kubejs/data/forfeit/worldgen/configured_feature/sky_stone_jasper.json"
-hash = "420263b0de527ed2648934b42e5cd538e6114804c5667f8f70ec835687d0bb05"
-
-[[files]]
-file = "kubejs/data/forfeit/worldgen/configured_feature/sky_stone_ochrum.json"
-hash = "39c0b46ed5715cbb35006f7186a291a7a26f2c8a72b17e1e09a9919a44ef7bd0"
-
-[[files]]
-file = "kubejs/data/forfeit/worldgen/configured_feature/sky_stone_quark_limestone.json"
-hash = "ad7d656ffbd1b1923d9b0ec136c1a9574dcf1939f1257e0a9ebe546627268895"
-
-[[files]]
-file = "kubejs/data/forfeit/worldgen/configured_feature/sky_stone_scoria.json"
-hash = "1ea4a6311328aff42a70b2edabc99bb202efaa9882937d008c4244997b15489f"
-
-[[files]]
-file = "kubejs/data/forfeit/worldgen/configured_feature/sky_stone_shale.json"
-hash = "3dc81ded3203ffa9bff352c19a2245e577a3748b764d5ab4b29461370a18642c"
-
-[[files]]
-file = "kubejs/data/forfeit/worldgen/configured_feature/sky_stone_tuff.json"
-hash = "cd6aa111fff25fba4b8648ee8f4a2371069f264be6dd3f5542d3fc9f57f6e35e"
-
-[[files]]
-file = "kubejs/data/forfeit/worldgen/configured_feature/sky_stone_veridium.json"
-hash = "9b571b41fa7ea8f73cd2bf29dee8e21992ceb9957aa40f28ad3fb58a0a2cc36e"
-
-[[files]]
-file = "kubejs/data/forfeit/worldgen/configured_feature/sky_uraninite.json"
-hash = "b17ecccec6d13bd020a797a6267fe95c2af76923738db64a61c3e00e23be8f5a"
-
-[[files]]
-file = "kubejs/data/forfeit/worldgen/placed_feature/sky_arcane_crystal.json"
-hash = "43363bdaab844a393c033e4032fd47bee13498963ea4ccabc25c035779b3169b"
-
-[[files]]
-file = "kubejs/data/forfeit/worldgen/placed_feature/sky_arlemite.json"
-hash = "5083d8b7d27c3bd982e75e9feb60ac108eae59ae31d9af9d2b94b2011c8edc26"
-
-[[files]]
-file = "kubejs/data/forfeit/worldgen/placed_feature/sky_cthonic_gold.json"
-hash = "4736899441a1beb73a190c52be7dcd5edcab9e9b9b5a7e7a2aeddae311545b85"
-
-[[files]]
-file = "kubejs/data/forfeit/worldgen/placed_feature/sky_diamond.json"
-hash = "4d27974b17cb844f6cd320783f4ee87f017d09d2774e4986b29568cd2dcdda1c"
-
-[[files]]
-file = "kubejs/data/forfeit/worldgen/placed_feature/sky_draconium.json"
-hash = "08f1328848be4f89a34f72aa9857ed6a878bcb9ab2097c31d44c39c9cf174584"
-
-[[files]]
-file = "kubejs/data/forfeit/worldgen/placed_feature/sky_gold.json"
-hash = "2529c003e2e20c1b09ce4e95c2f8bcbbe189c8836ae577d559c4f8eda6105641"
-
-[[files]]
-file = "kubejs/data/forfeit/worldgen/placed_feature/sky_ie_nickel.json"
-hash = "b6872753176c439566712413ae04ccab859547e062af52f7ae13f15acf7b4ad8"
-
-[[files]]
-file = "kubejs/data/forfeit/worldgen/placed_feature/sky_ie_silver.json"
-hash = "56ef8dfe4cdab666e5d82d9d17f7e5f6fa6e81fea4d7d91d7b6f18a02fe7680d"
-
-[[files]]
-file = "kubejs/data/forfeit/worldgen/placed_feature/sky_ie_uranium.json"
-hash = "7d1e88b1c515e4519cb9bb1cc3e84dff1bd97aee32ab751ef8c41c9c23347aa3"
-
-[[files]]
-file = "kubejs/data/forfeit/worldgen/placed_feature/sky_lapis.json"
-hash = "7eba82f179be342b82e9381f6cf26a9274f52e9f296fbf2bf163abd0dac399c6"
-
-[[files]]
-file = "kubejs/data/forfeit/worldgen/placed_feature/sky_malum_quartz.json"
-hash = "ffe0d1fdf3023cbd16354866452bdc7e12454a2a557b56578016d0df013b730d"
-
-[[files]]
-file = "kubejs/data/forfeit/worldgen/placed_feature/sky_mek_fluorite.json"
-hash = "602f83092f54512785f03b21562cca7a58ecfbaf100fe50324956c4704125aaa"
-
-[[files]]
-file = "kubejs/data/forfeit/worldgen/placed_feature/sky_mek_uranium.json"
-hash = "eec8c41c03fbd3c4e14c355e9e383b02d3a687142f0ab56f629b7e9b29f2a820"
-
-[[files]]
-file = "kubejs/data/forfeit/worldgen/placed_feature/sky_mithril.json"
-hash = "d7b35be367cca2f133b91a25170a5ea57b0fa56896c12b72b40bd3cd4017de58"
-
-[[files]]
-file = "kubejs/data/forfeit/worldgen/placed_feature/sky_platinum.json"
-hash = "8f3913dd21d0ef8e36701bd5ef87e35897371efdc2ac5b7af1db6c89f10fa0c6"
-
-[[files]]
-file = "kubejs/data/forfeit/worldgen/placed_feature/sky_redstone.json"
-hash = "200a36a0f9fcca930b6525fdbfdca4f96f15d4a1348f1d834838ac5371efbe7b"
-
-[[files]]
-file = "kubejs/data/forfeit/worldgen/placed_feature/sky_rupee.json"
-hash = "abf505c3c1541d41e3cc834fdf1389de8a4c456bdc810e8bbff18903bf5370ea"
-
-[[files]]
-file = "kubejs/data/forfeit/worldgen/placed_feature/sky_stone_andesite.json"
-hash = "3fd9a1d64066c2fce29cdaa41fdac9aad1e069cea14392e87cdb702edc939b8c"
-
-[[files]]
-file = "kubejs/data/forfeit/worldgen/placed_feature/sky_stone_asurine.json"
-hash = "c714726e6b2a2371e15f7ac3b18ba8d3d06bbecd6dc79ff3433005054b0f7968"
-
-[[files]]
-file = "kubejs/data/forfeit/worldgen/placed_feature/sky_stone_calcite.json"
-hash = "a3c1f4a1428d3e2fade3fa1b2afb209fd82510f71a92a274b3ee50f93cc5e6d8"
-
-[[files]]
-file = "kubejs/data/forfeit/worldgen/placed_feature/sky_stone_create_limestone.json"
-hash = "fcd02faf83d4f4300d31817ea641a10406cbd1888c062ef26122f629d548d0ba"
-
-[[files]]
-file = "kubejs/data/forfeit/worldgen/placed_feature/sky_stone_crimsite.json"
-hash = "1a3bdd345af451b9f0c0fd8fe25afdf53266bdf785ebbc7719e1950706c3a642"
-
-[[files]]
-file = "kubejs/data/forfeit/worldgen/placed_feature/sky_stone_diorite.json"
-hash = "0076cd594081ff15619af0d6507b6069d11eff3a6a80895714801e48476c9bc8"
-
-[[files]]
-file = "kubejs/data/forfeit/worldgen/placed_feature/sky_stone_granite.json"
-hash = "547858ba642350a6bfd69196c17382c9d5593f1fbee073bd1ce49cc2baa357b7"
-
-[[files]]
-file = "kubejs/data/forfeit/worldgen/placed_feature/sky_stone_jasper.json"
-hash = "59f371e89ec68b3567ecf857ee4c38a9d5bd095cb3b954123e1eb8c9ddc8dbf7"
-
-[[files]]
-file = "kubejs/data/forfeit/worldgen/placed_feature/sky_stone_ochrum.json"
-hash = "d321657208e533fd45d5e08a91bc95bdbab499758a3d7c86f5527be95cbc3dde"
-
-[[files]]
-file = "kubejs/data/forfeit/worldgen/placed_feature/sky_stone_quark_limestone.json"
-hash = "6d490048bb3c5706c778360fce151ec55a264a9d34004b0593a4cf70471663b2"
-
-[[files]]
-file = "kubejs/data/forfeit/worldgen/placed_feature/sky_stone_scoria.json"
-hash = "af2486f7681f91b3815334d3170ba1da6922e3a90d2d8190474f592bed09212d"
-
-[[files]]
-file = "kubejs/data/forfeit/worldgen/placed_feature/sky_stone_shale.json"
-hash = "eb47647915b2ba11651d44d211fc2eb2f0dc0a2f1c2af092c4360b1c434c0ddc"
-
-[[files]]
-file = "kubejs/data/forfeit/worldgen/placed_feature/sky_stone_tuff.json"
-hash = "ec1148a712909b78efdb0ca833a5f43fab2fd4bf011fe98c77d6a2de46a5e6d0"
-
-[[files]]
-file = "kubejs/data/forfeit/worldgen/placed_feature/sky_stone_veridium.json"
-hash = "a45f45ee56bb07e6b7395b462e2cd8b5d45241e554413abad450a93438be9b4a"
-
-[[files]]
-file = "kubejs/data/forfeit/worldgen/placed_feature/sky_uraninite.json"
-hash = "a790ac3787e4447ba57e7097c665e112d6a1be61375762550eb3a877bd9470ce"
 
 [[files]]
 file = "kubejs/data/irons_spellbooks/irons_spellbooks_spell_config/angel_wing.json"
@@ -599,7 +343,7 @@ hash = "15156495d47316c909f7ccf140e6b3840004528e0735abc767835c1edd67ee23"
 
 [[files]]
 file = "kubejs/server_scripts/forfeit_borders.js"
-hash = "6318be262474558ff90578cb0567accf355e774223e48a3add43b3f210b3f266"
+hash = "b7e117e8736a06826110069d0acb0053438df41765e38ad791767675bdbd5421"
 
 [[files]]
 file = "kubejs/server_scripts/forfeit_compasses.js"
@@ -632,6 +376,10 @@ hash = "f2b5f89e74ea5a2b07980793e0aa129451e8144c7d5efe3640a72081c052bb4c"
 [[files]]
 file = "kubejs/server_scripts/forfeit_joinprotect.js"
 hash = "752dda6a8d3377612491dc79777af2832d93e92e939048bc3e89255b3d1ad005"
+
+[[files]]
+file = "kubejs/server_scripts/forfeit_mainland_portal.js"
+hash = "d6e1d7d5603890a0e8917ecc752025ff7182ac1b9b531314193d7ccc36bc9b53"
 
 [[files]]
 file = "kubejs/server_scripts/forfeit_moblimit.js"

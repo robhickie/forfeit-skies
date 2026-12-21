@@ -8,7 +8,8 @@ const FORFEIT_BORDERS = {
   'minecraft:overworld': 20000,          // ±10000 (Rob, 2026-12-07); pre-generated to ±10200
   'minecraft:the_nether': 6000,          // ±3000 (Rob, 2026-12-07); pre-generated to ±3200
   'minecraft:the_end': 6000,             // ±3000; pre-generated to ±3200; End open (Rob, by 2026-12-12)
-  'aether:the_aether': 4000,             // ±2000; pre-generated to ±2176
+  'forfeit:mainland': 9984,              // ±4992 (Rob, 2026-12-21); pre-generated on Rob-PC to ±5120
+  'aether:the_aether': 4000,            // ±2000; pre-generated to ±2176
   'undergarden:undergarden': 2000,       // ±1000; pre-generated to ±1152
   'deeperdarker:otherside': 2000,
   'the_bumblezone:the_bumblezone': 4000, // ±2000 (Rob, 2026-12-07); pre-generated to ±2176
