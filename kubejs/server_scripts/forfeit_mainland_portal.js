@@ -9,7 +9,7 @@ const MAINLAND_PORTALS = [
   {
     name: 'to The Mainland',
     dim: 'minecraft:overworld',
-    // by world spawn, spot chosen by Rob 2026-12-21; frame of crying obsidian, walk through heading east
+    // by world spawn, spot chosen by Rob 2026-12-21; frame of bedrock (unbreakable, Rob), walk through heading east
     box: { x1: 238, y1: 302, z1: 322, x2: 238, y2: 305, z2: 324 },
     to: { dim: 'forfeit:mainland', x: -1010.5, y: 67, z: -1663.5, yaw: 90 }
   },
