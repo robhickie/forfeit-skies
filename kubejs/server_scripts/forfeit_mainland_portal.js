@@ -35,7 +35,7 @@ ServerEvents.tick(event => {
   if (!MAINLAND_PORTALS_ENABLED) return
   const server = event.server
   const now = server.tickCount
-  if (now % 5 != 0) return
+  if (now % 2 != 0) return
   const players = server.players
   for (let i = 0; i < players.size(); i++) {
     let p = players.get(i)
@@ -43,13 +43,7 @@ ServerEvents.tick(event => {
     for (let j = 0; j < MAINLAND_PORTALS.length; j++) {
       let portal = MAINLAND_PORTALS[j]
       if (portal.dim !== dim) continue
-      // portal particles near anyone standing close (cheap: only when a player is within 16 blocks)
       let b = portal.box
-      let cx = (b.x1 + b.x2) / 2 + 0.5, cy = (b.y1 + b.y2) / 2 + 0.5, cz = (b.z1 + b.z2) / 2 + 0.5
-      if (now % 10 == 0 && Math.abs(p.x - cx) < 16 && Math.abs(p.z - cz) < 16 && Math.abs(p.y - cy) < 16) {
-        server.runCommandSilent(`execute in ${dim} run particle minecraft:portal ${cx} ${cy} ${cz} ` +
-          `${Math.abs(b.x2 - b.x1) / 2 + 0.3} ${Math.abs(b.y2 - b.y1) / 2 + 0.3} ${Math.abs(b.z2 - b.z1) / 2 + 0.3} 0.2 40`)
-      }
       if (!mainlandInBox(p, b)) continue
       let key = String(p.uuid)
       if (mainlandLastTrip[key] && now - mainlandLastTrip[key] < MAINLAND_COOLDOWN_TICKS) continue
@@ -61,5 +55,24 @@ ServerEvents.tick(event => {
       console.info(`[mainland_portal] ${p.username} went ${portal.name}`)
       break
     }
+  }
+})
+
+// The openings are filled with real nether_portal blocks (axis z) for the look. Vanilla would send anything standing
+// in them to the Nether (players after 4 s, creative players and items almost at once), so cancel every Nether trip
+// that starts inside one of these boxes; the tick handler above does the real teleport.
+function mainlandInBoxLoose(e, b) {
+  const x = Math.floor(e.x), y = Math.floor(e.y), z = Math.floor(e.z)
+  return x >= Math.min(b.x1, b.x2) - 1 && x <= Math.max(b.x1, b.x2) + 1 &&
+         y >= Math.min(b.y1, b.y2) - 1 && y <= Math.max(b.y1, b.y2) + 1 &&
+         z >= Math.min(b.z1, b.z2) - 1 && z <= Math.max(b.z1, b.z2) + 1
+}
+NativeEvents.onEvent('net.neoforged.neoforge.event.entity.EntityTravelToDimensionEvent', event => {
+  if (String(event.getDimension().location()) !== 'minecraft:the_nether') return
+  const e = event.getEntity()
+  const dim = String(e.level.dimension)
+  for (let j = 0; j < MAINLAND_PORTALS.length; j++) {
+    let portal = MAINLAND_PORTALS[j]
+    if (portal.dim === dim && mainlandInBoxLoose(e, portal.box)) { event.setCanceled(true); return }
   }
 })

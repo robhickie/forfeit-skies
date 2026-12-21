@@ -379,7 +379,7 @@ hash = "752dda6a8d3377612491dc79777af2832d93e92e939048bc3e89255b3d1ad005"
 
 [[files]]
 file = "kubejs/server_scripts/forfeit_mainland_portal.js"
-hash = "db2f1544ecea2c430259f5bb0eb6d5107b418b474124625eb964b645cf19dea3"
+hash = "f55146e4cebd56311562117c0f3b93c58fd265ed6ccf36d4137c60c99a8f7492"
 
 [[files]]
 file = "kubejs/server_scripts/forfeit_moblimit.js"
