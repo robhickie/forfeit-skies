@@ -82,6 +82,10 @@ file = "config/vampirism-common.toml"
 hash = "ad0faeb216f0c7b68184d81d8a970ae8c818f692ba803ad21c71af679640ec16"
 
 [[files]]
+file = "kubejs/assets/discerning_the_eldritch/lang/en_us.json"
+hash = "bc3518634e691cb3bd37e8b87c7777f5009fbcbef0f9913fd928db5ad590bc6e"
+
+[[files]]
 file = "kubejs/assets/forfeit/lang/en_us.json"
 hash = "d4ebbb1b44a92bbd97895d68ea09c8027f06b0f03a61113e1a1d6336835e150e"
 
