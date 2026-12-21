@@ -9,14 +9,16 @@ const MAINLAND_PORTALS = [
   {
     name: 'to The Mainland',
     dim: 'minecraft:overworld',
-    box: { x1: 0, y1: 0, z1: 0, x2: 0, y2: 0, z2: 0 }, // inclusive block coords, set at go-live
-    to: { dim: 'forfeit:mainland', x: 0.5, y: 0, z: 0.5, yaw: 0 }
+    // by world spawn, spot chosen by Rob 2026-12-21; frame of crying obsidian, walk through heading east
+    box: { x1: 238, y1: 302, z1: 322, x2: 238, y2: 305, z2: 324 },
+    to: { dim: 'forfeit:mainland', x: -1010.5, y: 67, z: -1663.5, yaw: 90 }
   },
   {
     name: 'to the Sky Islands',
     dim: 'forfeit:mainland',
-    box: { x1: 0, y1: 0, z1: 0, x2: 0, y2: 0, z2: 0 },
-    to: { dim: 'minecraft:overworld', x: 0.5, y: 0, z: 0.5, yaw: 0 }
+    // Mainland plains (Y 66 stone-brick platform x -1013..-1005, z -1668..-1660)
+    box: { x1: -1009, y1: 67, z1: -1665, x2: -1009, y2: 70, z2: -1663 },
+    to: { dim: 'minecraft:overworld', x: 236.5, y: 302, z: 323.5, yaw: 90 }
   }
 ]
 const MAINLAND_COOLDOWN_TICKS = 60 // after a trip, ignore portals for 3 s
