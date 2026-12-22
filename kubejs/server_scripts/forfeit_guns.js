@@ -2,13 +2,14 @@
 // Lag: nothing here ticks or scans. The damage part runs only when a TaCZ bullet hits an
 // entity; the recipe part runs once while the server loads its recipes.
 //
-// config/tacz-server.toml sets the general level (damage 0.4, headshot 0.8, armour-ignore 0.5),
-// which is what normal mobs take and what gun tooltips show. This file changes two targets:
+// config/tacz-server.toml sets the general level (damage 0.8, armour-ignore 0.5),
+// which is what normal mobs take and what gun tooltips show. This file adjusts headshots, players and bosses:
 const GUNS = {
-  player: 0.75,        // damage to players, compared with normal mobs
-  playerMaxHit: 12,    // most one bullet can do to a player before armour, headshot included. Bullets can't crit (see data/apothic_attributes)
-  playerPierce: 0.35,  // part of what a player's armour and Protection would block that gets through anyway (0 = normal armour)
-  playerBlast: 0.33,   // rocket/grenade blast on a player, after armour
+  headshot: 1.5,       // every gun, every target (replaces each gun's own headshot number)
+  player: 0.375,       // damage to players, compared with normal mobs
+  playerMaxHit: 12,    // most one body shot can do to a player before armour; a headshot is 1.5x that = 18 of 20 health. Bullets can't crit (see data/apothic_attributes)
+  playerPierce: 0.6,   // part of what a player's armour and Protection would block that gets through anyway (0 = normal armour)
+  playerBlast: 0.165,  // rocket/grenade blast on a player, after armour
   playerMaxBlast: 16,  // most one blast can do to a player
   boss: 0.6            // damage to bosses (entity tag c:bosses)
 }
@@ -22,9 +23,9 @@ let gunErrorLogged = false
 function gunDamage(event) {
   const e = event.hurtEntity
   if (!e) return
+  if (event.isHeadShot()) event.setHeadshotMultiplier(GUNS.headshot)
   if (e.isPlayer()) {
-    event.setBaseAmount(Math.min(event.baseAmount * GUNS.player,
-      GUNS.playerMaxHit / (event.isHeadShot() ? event.headshotMultiplier : 1)))
+    event.setBaseAmount(Math.min(event.baseAmount * GUNS.player, GUNS.playerMaxHit))
   } else if (e.entityType['is(net.minecraft.tags.TagKey)']($GunBossTag)) {
     event.setBaseAmount(event.baseAmount * GUNS.boss)
   }
@@ -44,6 +45,7 @@ function gunPlayerHurt(event) {
   const by = event.source.getImmediate()
   if (!by || !String(by.type).startsWith('tacz:')) return
   const c = event.container
+  if (c.newDamage <= 0) return // already cancelled, e.g. by forfeit_joinprotect.js
   if (String(event.source.getType()).startsWith('explosion')) {
     c.setNewDamage(Math.min(c.newDamage * GUNS.playerBlast, GUNS.playerMaxBlast))
   } else {

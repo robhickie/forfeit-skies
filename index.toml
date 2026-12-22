@@ -75,7 +75,7 @@ hash = "4bac89e757d9ee47b9a2999ddec54819e3d22ff0b6b5157388da785d5f3aafdc"
 
 [[files]]
 file = "config/tacz-server.toml"
-hash = "c09919aeacb8ed452396cbc006a2cf8cc76ea6d86d39c8463f5ea54e858beade"
+hash = "71f71bb1fa823b96b4ee3912d5a329e578fbf871cada0f8ab73468c02685caaf"
 
 [[files]]
 file = "config/tectonic.json"
@@ -383,7 +383,7 @@ hash = "a7e37f52ade69b861d0c3851d67e7a7b13dbbff2042fff59650d89629ef63821"
 
 [[files]]
 file = "kubejs/server_scripts/forfeit_guns.js"
-hash = "955f1fcd719fee0d9cbf6931dda45d07af61c88b50aeae335b11f5025263b41f"
+hash = "75915cec56a6f9618f2bba5ab618551cbc9ff9199704ae08dd1eecf348209008"
 
 [[files]]
 file = "kubejs/server_scripts/forfeit_idle_pregen.js"
