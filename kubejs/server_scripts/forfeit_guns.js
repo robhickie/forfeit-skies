@@ -7,6 +7,7 @@
 const GUNS = {
   player: 0.75,        // damage to players, compared with normal mobs
   playerMaxHit: 12,    // most one bullet can do to a player before armour, headshot included. Bullets can't crit (see data/apothic_attributes)
+  playerPierce: 0.35,  // part of what a player's armour and Protection would block that gets through anyway (0 = normal armour)
   playerBlast: 0.33,   // rocket/grenade blast on a player, after armour
   playerMaxBlast: 16,  // most one blast can do to a player
   boss: 0.6            // damage to bosses (entity tag c:bosses)
@@ -35,15 +36,23 @@ NativeEvents.onEvent('com.tacz.guns.api.event.common.EntityHurtByGunEvent$Pre', 
   }
 })
 
-// Rocket and grenade blasts are not bullet hits, so they are limited here. Runs only when a player is hurt.
-function gunBlast(event) {
-  if (!String(event.source.getType()).startsWith('explosion')) return
+// The last step of damage, after armour and enchantments. Only does work for a player hurt by a TaCZ gun:
+// bullets get part of the blocked damage back, rocket and grenade blasts are limited.
+const $GunCut = Java.loadClass('net.neoforged.neoforge.common.damagesource.DamageContainer$Reduction')
+function gunPlayerHurt(event) {
+  if (!event.entity.isPlayer()) return
   const by = event.source.getImmediate()
-  if (by && String(by.type).startsWith('tacz:')) event.damage = Math.min(event.damage * GUNS.playerBlast, GUNS.playerMaxBlast)
+  if (!by || !String(by.type).startsWith('tacz:')) return
+  const c = event.container
+  if (String(event.source.getType()).startsWith('explosion')) {
+    c.setNewDamage(Math.min(c.newDamage * GUNS.playerBlast, GUNS.playerMaxBlast))
+  } else {
+    c.setNewDamage(c.newDamage + GUNS.playerPierce * (c.getReduction($GunCut.ARMOR) + c.getReduction($GunCut.ENCHANTMENTS)))
+  }
 }
-EntityEvents.beforeHurt('minecraft:player', event => {
-  try { gunBlast(event) } catch (err) {
-    if (!gunErrorLogged) console.error('[guns] blast script error, using normal blast damage: ' + err)
+NativeEvents.onEvent('net.neoforged.neoforge.event.entity.living.LivingDamageEvent$Pre', event => {
+  try { gunPlayerHurt(event) } catch (err) {
+    if (!gunErrorLogged) console.error('[guns] player damage script error, using normal damage: ' + err)
     gunErrorLogged = true
   }
 })

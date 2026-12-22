@@ -383,7 +383,7 @@ hash = "a7e37f52ade69b861d0c3851d67e7a7b13dbbff2042fff59650d89629ef63821"
 
 [[files]]
 file = "kubejs/server_scripts/forfeit_guns.js"
-hash = "d73b6242b1f903de4a01051061ed6706c9d0442dd5838ac940583cfc04ab6c0b"
+hash = "955f1fcd719fee0d9cbf6931dda45d07af61c88b50aeae335b11f5025263b41f"
 
 [[files]]
 file = "kubejs/server_scripts/forfeit_idle_pregen.js"
