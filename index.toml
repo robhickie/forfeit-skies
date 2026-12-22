@@ -70,6 +70,14 @@ file = "config/sparsestructures.json5"
 hash = "75a830a8a005a44bbc21b51066d54558f6dd1fa61960e9fedd173ade24913725"
 
 [[files]]
+file = "config/tacz-common.toml"
+hash = "4bac89e757d9ee47b9a2999ddec54819e3d22ff0b6b5157388da785d5f3aafdc"
+
+[[files]]
+file = "config/tacz-server.toml"
+hash = "c09919aeacb8ed452396cbc006a2cf8cc76ea6d86d39c8463f5ea54e858beade"
+
+[[files]]
 file = "config/tectonic.json"
 hash = "6250b0983c6adc8f40f2bef32025fb96a64328a7a8388583da3cca728bbaf3ac"
 
@@ -128,6 +136,10 @@ hash = "ddf2b3d7285471f6d50bae6b4e76b0cd703f5e52a1a2f20caad275fa3691d549"
 [[files]]
 file = "kubejs/data/aeronauticsdiscovery/template_defaults/airplane.json"
 hash = "13426ad360c3667eb5ce3a63cb1fab8b79c4595a435ba46fbf965ab8652cec4d"
+
+[[files]]
+file = "kubejs/data/apothic_attributes/tags/damage_type/cannot_critically_strike.json"
+hash = "cd9585f7e82f98df9ec36d67d87b4cb99e093439442c9f485e659717c0395e75"
 
 [[files]]
 file = "kubejs/data/ctov/lithostitched/worldgen_modifier/waystone/beach.json"
@@ -368,6 +380,10 @@ hash = "aa854e65f92e7074cde475e236e8e844d27b4330b584d300e1028f70e9b8128b"
 [[files]]
 file = "kubejs/server_scripts/forfeit_gravexp.js"
 hash = "a7e37f52ade69b861d0c3851d67e7a7b13dbbff2042fff59650d89629ef63821"
+
+[[files]]
+file = "kubejs/server_scripts/forfeit_guns.js"
+hash = "d73b6242b1f903de4a01051061ed6706c9d0442dd5838ac940583cfc04ab6c0b"
 
 [[files]]
 file = "kubejs/server_scripts/forfeit_idle_pregen.js"
@@ -2199,6 +2215,11 @@ metafile = true
 [[files]]
 file = "mods/theurgy.pw.toml"
 hash = "8202c50a65e4b2ba83cefc187b6be986a504d1bce6799d2b243dead18b61949d"
+metafile = true
+
+[[files]]
+file = "mods/timeless-and-classics-zero.pw.toml"
+hash = "ffef989771989c1bbb96b20c26f32d2a388ed16269a8cec984c09151fe1e8229"
 metafile = true
 
 [[files]]
