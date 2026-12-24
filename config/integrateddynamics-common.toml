@@ -130,7 +130,7 @@
 		#The maximum offset in blocks a directional connector can look for its target.
 		maxDirectionalConnectorOffset = 512
 		#The distance from which part offsets should be shown.
-		partOffsetRenderDistance = 16
+		partOffsetRenderDistance = 6
 		#The maximum length of an uncompressed encoded value, both when encoding and when decoding.
 		valueEncodingMaxLength = 65536
 		#The maximum nesting depth of an encoded value, both when encoding and when decoding.

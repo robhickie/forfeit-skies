@@ -43,7 +43,7 @@ hash = "d51a853bdb3bf01202850de11dce611df686e5e9d6793b885e545026ff071126"
 
 [[files]]
 file = "config/integrateddynamics-common.toml"
-hash = "d416445d5ce82b27037f039521accbdfda1acdb3189f15a4b46f71fa7d294990"
+hash = "4c5cc42518ec37bd89b06629890251925c734272ba7e55429ecc44ec964af05e"
 
 [[files]]
 file = "config/inventoryessentials-common.toml"
