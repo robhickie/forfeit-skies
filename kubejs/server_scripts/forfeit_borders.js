@@ -6,7 +6,7 @@
 // Keep each border at least 128 blocks inside the pre-generated area. Sizes are full widths in blocks, centred on 0,0.
 const FORFEIT_BORDERS = {
   'minecraft:overworld': 20000,          // ±10000 (Rob, 2026-12-07); pre-generated to ±10200
-  'minecraft:the_nether': 6000,          // ±3000 (Rob, 2026-12-07); pre-generated to ±3200
+  'minecraft:the_nether': 10000,         // ±5000 (Rob, 2026-12-24); pre-generated to ±5200
   'minecraft:the_end': 6000,             // ±3000; pre-generated to ±3200; End open (Rob, by 2026-12-12)
   'forfeit:mainland': 9984,              // ±4992 (Rob, 2026-12-21); pre-generated on Rob-PC to ±5120
   'aether:the_aether': 4000,            // ±2000; pre-generated to ±2176
