@@ -15,6 +15,7 @@ MOBFARMS.forEach(f => {
   f.total = 0
   f.jobs = []      // stacks still dying: { type, level, x, y, z, source, left, hit }
   f.loot = null    // { level, x, y, z, pos, items: [], xp } while a kill is being paid out
+  f.piles = []     // piles of loot still to drop: { level, x, y, z, stack }
 })
 
 function mobfarmOf(e) {
@@ -49,9 +50,12 @@ const $MobfarmOrb = Java.loadClass('net.minecraft.world.entity.ExperienceOrb')
 let mobfarmPaying = false
 
 // One tick with 400 deaths froze the server ~0.5 s (2026-12-25 profile: XP orbs, item entities and every mod's drop
-// hooks, 400 times). So the killing blow takes MOBFARM_WAVE of the stack and the rest die in waves, one per tick, by
-// the same player and weapon. Drops and XP are collected and come out together at the end, in full piles.
-const MOBFARM_WAVE = 12   // one enderman costs ~1.5 ms with a heavily enchanted sword
+// hooks, 400 times). So the killing blow takes one of the stack and the rest die in waves of MOBFARM_WAVE by the same
+// player and weapon, as many waves per tick as fit in MOBFARM_MS. One each, because a cleaving sword hits every stack in
+// the same tick. Drops and XP are collected; the loot then lands in full piles, MOBFARM_PILES per tick.
+const MOBFARM_WAVE = 4
+const MOBFARM_MS = 12      // a full tick is 50 ms and the rest of the server needs ~30
+const MOBFARM_PILES = 15
 
 function mobfarmFlush(f) {
   const pay = f.loot
@@ -61,12 +65,23 @@ function mobfarmFlush(f) {
   pay.items.forEach(st => {
     const pile = st.getMaxStackSize() > 1 ? 64 : 1
     while (!st.isEmpty()) {
-      let ent = new $MobfarmItem(pay.level, pay.x, pay.y, pay.z, st.split(pile))
-      ent.setDefaultPickUpDelay()
-      pay.level.addFreshEntity(ent)
+      f.piles.push({ level: pay.level, x: pay.x, y: pay.y, z: pay.z, stack: st.split(pile) })
     }
   })
   if (pay.xp > 0) $MobfarmOrb.award(pay.level, pay.pos, pay.xp)
+}
+
+function mobfarmDrop(f) {
+  f.piles.splice(0, MOBFARM_PILES).forEach(p => {
+    let ent = new $MobfarmItem(p.level, p.x, p.y, p.z, p.stack)
+    ent.setDefaultPickUpDelay()
+    p.level.addFreshEntity(ent)
+  })
+}
+
+function mobfarmKill(f) {
+  const start = Date.now()
+  do { mobfarmWave(f) } while (f.jobs.length > 0 && Date.now() - start < MOBFARM_MS)
 }
 
 // Ordinary gear (vanilla's 8.5% drop chance) goes. Guaranteed drops (picked up or boss gear) and backpacks stay, and
@@ -112,7 +127,7 @@ function mobfarmWave(f) {
   const job = f.jobs[0]
   try {
     if (job.hit && job.hit.isAlive()) {   // something saved it: give the stack back
-      $MobfarmStacks.setStackSize(job.hit, MOBFARM_WAVE + job.left)
+      $MobfarmStacks.setStackSize(job.hit, 1 + job.left)
       job.left = 0
     }
     job.hit = null
@@ -144,7 +159,8 @@ if ($MobfarmStacks) {
   ServerEvents.tick(event => {
     MOBFARMS.forEach(f => {
       if (event.server.tickCount % 20 == 0) mobfarmCount(f, event.server)   // once a second, so a kill makes room straight away
-      if (f.jobs.length > 0) mobfarmWave(f)
+      if (f.piles.length > 0) mobfarmDrop(f)
+      if (f.jobs.length > 0) mobfarmKill(f)
     })
   })
 
@@ -171,8 +187,8 @@ if ($MobfarmStacks) {
     if (size <= MOBFARM_WAVE || event.getNewDamage() < e.getHealth() + e.getAbsorptionAmount()) return
     if (!f.loot) f.loot = { level: e.level, x: e.x, y: e.y, z: e.z, pos: e.position(), items: [], xp: 0 }
     if (!src.getActual() || !src.getActual().isPlayer()) console.info('[' + f.name + '] stack of ' + size + ' ' + String(e.type) + ' killed by ' + by + ', not a player')
-    $MobfarmStacks.setStackSize(e, MOBFARM_WAVE)
-    f.jobs.push({ type: String(e.type), level: e.level, x: e.x, y: e.y, z: e.z, source: src, left: size - MOBFARM_WAVE, hit: e })
+    $MobfarmStacks.setStackSize(e, 1)
+    f.jobs.push({ type: String(e.type), level: e.level, x: e.x, y: e.y, z: e.z, source: src, left: size - 1, hit: e })
   })
 
   NativeEvents.onEvent('lowest', 'net.neoforged.neoforge.event.entity.living.LivingDropsEvent', event => {
