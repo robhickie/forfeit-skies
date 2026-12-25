@@ -4,6 +4,8 @@
 //        pit y 257, added 2026-12-25)
 // wake: give the mobs their AI back (the End spawners have the Rune of Stupor). MobStacker never stacks mobs without
 // AI. The base farm keeps them without AI, so witches don't throw potions, and is stacked by mobfarmStack() instead.
+// Farms without wake also: strip ordinary gear and turn babies away (only identical adults stack, and nearly every
+// skeleton and piglin spawns with different gear), and ignore cramming damage (it killed whole stacks in one tick).
 // max: spawning pauses at this many mobs in total, stacks counted in full.
 const MOBFARMS = [
   { name: 'enderfarm', dim: 'minecraft:the_end', x: 274, y: 44, z: 16, r: 48, max: 2000, wake: true, mobs: ['minecraft:enderman'] },
@@ -27,15 +29,19 @@ function mobfarmOf(e) {
 // Cramming damage hits the mobs every tick and keeps them in hit-immunity, so player hits got blocked. A player hit
 // clears that immunity first (LivingIncomingDamageEvent runs before the immunity check), so every hit lands.
 NativeEvents.onEvent('net.neoforged.neoforge.event.entity.living.LivingIncomingDamageEvent', event => {
+  const f = mobfarmOf(event.entity)
+  if (!f) return
+  if (!f.wake && String(event.source.getType()) === 'cramming') { event.setCanceled(true); return }
   const src = event.source.getActual()   // KubeJS's name for DamageSource.getEntity(); .entity is undefined here
-  if (!src || !src.isPlayer()) return
-  if (mobfarmOf(event.entity)) event.entity.invulnerableTime = 0
+  if (src && src.isPlayer()) event.entity.invulnerableTime = 0
 })
 
 // Stacks (2026-12-24): MobStacker (server only, rules in world/serverconfig/mobstacker-rules.json) merges the farm's
 // mobs into "Enderman x400" and one kill drops the loot and XP of the whole stack. Without MobStacker installed, or
 // without a rule for the farm, nothing below stacks.
 const $MobfarmStacks = Java.tryLoadClass('com.frikinjay.mobstacker.stack.StackManager')
+const $MobfarmCompat = Java.tryLoadClass('com.frikinjay.mobstacker.stack.McCompat')
+const $MobfarmSlot = Java.loadClass('net.minecraft.world.entity.EquipmentSlot')
 const $MobfarmAABB = Java.loadClass('net.minecraft.world.phys.AABB')
 const $MobfarmMob = Java.loadClass('net.minecraft.world.entity.Mob')
 const $MobfarmStack = Java.loadClass('net.minecraft.world.item.ItemStack')
@@ -64,16 +70,33 @@ function mobfarmFlush(f) {
   if (pay.xp > 0) $MobfarmOrb.award(pay.level, pay.pos, pay.xp)
 }
 
+// Ordinary gear (vanilla's 8.5% drop chance) goes. Guaranteed drops (picked up or boss gear) and backpacks stay, and
+// those mobs stay single. Only single mobs: MobStacker splits a stack when its gear changes.
+function mobfarmStrip(e) {
+  if (e.hasCustomName() || $MobfarmStacks.getStackSize(e) > 1) return
+  e.setCanPickUpLoot(false)
+  e.setLeftHanded(false)
+  const worn = []
+  $MobfarmSlot.values().forEach(slot => { if (!e.getItemBySlot(slot).isEmpty()) worn.push(slot) })
+  if (worn.some(slot => $MobfarmCompat.isPreservedDrop(e, slot) || String(e.getItemBySlot(slot).getId()).startsWith('sophisticatedbackpacks:'))) return
+  worn.forEach(slot => e.setItemSlot(slot, $MobfarmStack.EMPTY))
+}
+
 // MobStacker skips mobs without AI. Switch it on, let MobStacker merge, switch it off again, all inside one tick, so
-// none of them ever gets to act.
+// none of them ever gets to act. Mobs that do have AI sit this out, or the two kinds would merge.
 function mobfarmStack(mobs) {
   const still = mobs.filter(e => e.isAlive() && e.isNoAi())
+  const awake = mobs.filter(e => e.isAlive() && !e.isNoAi() && $MobfarmStacks.getCanStack(e))
   try {
+    still.forEach(e => mobfarmStrip(e))
+    awake.forEach(e => $MobfarmStacks.setCanStack(e, false))
     still.forEach(e => e.setNoAi(false))
     still.forEach(e => { if (e.isAlive()) $MobfarmStacks.tryStack(e) })
-  } finally {
-    still.forEach(e => e.setNoAi(true))
+  } catch (err) {
+    console.error('[mobfarm] stacking failed: ' + err)
   }
+  still.forEach(e => e.setNoAi(true))
+  awake.forEach(e => $MobfarmStacks.setCanStack(e, true))
 }
 
 function mobfarmCount(f, server) {
@@ -131,6 +154,7 @@ if ($MobfarmStacks) {
       const e = event.entity
       if (mobfarmOf(e) !== farm) return
       if (farm.wake && e.isNoAi()) e.setNoAi(false)
+      if (!farm.wake && !mobfarmPaying && e.isNoAi() && e.isBaby()) { event.cancel(); return }
       // Only fresh, single mobs are turned away: stacks and named ones loading in with the chunk always stay.
       if (!mobfarmPaying && farm.total >= farm.max && e.tickCount == 0 && !e.hasCustomName() && $MobfarmStacks.getStackSize(e) <= 1) event.cancel()
     })
@@ -140,12 +164,14 @@ if ($MobfarmStacks) {
     if (mobfarmPaying) return
     const e = event.entity
     const src = event.source
-    if (!src.getActual() || !src.getActual().isPlayer()) return
     const f = mobfarmOf(e)
     if (!f) return
+    const by = String(src.getType())
+    if (by === 'genericKill' || by === 'outOfWorld') return   // /kill and the void: MobStacker removes the stack itself
     const size = $MobfarmStacks.getStackSize(e)
     if (size <= MOBFARM_WAVE || event.getNewDamage() < e.getHealth() + e.getAbsorptionAmount()) return
     if (!f.loot) f.loot = { level: e.level, x: e.x, y: e.y, z: e.z, pos: e.position(), items: [], xp: 0 }
+    if (!src.getActual() || !src.getActual().isPlayer()) console.info('[' + f.name + '] stack of ' + size + ' ' + String(e.type) + ' killed by ' + by + ', not a player')
     $MobfarmStacks.setStackSize(e, MOBFARM_WAVE)
     f.jobs.push({ type: String(e.type), level: e.level, x: e.x, y: e.y, z: e.z, source: src, left: size - MOBFARM_WAVE, hit: e })
   })
