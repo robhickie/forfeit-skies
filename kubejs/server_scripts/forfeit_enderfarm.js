@@ -20,7 +20,7 @@ NativeEvents.onEvent('net.neoforged.neoforge.event.entity.living.LivingIncomingD
 // endermen into "Enderman x400" and one kill drops the loot and XP of the whole stack. It never stacks mobs without AI
 // and has no overall limit, so here farm endermen get their AI back (the spawners have the Rune of Stupor) and
 // spawning pauses at ENDERFARM_MAX endermen in total. Without MobStacker installed nothing below runs.
-const ENDERFARM_MAX = 800
+const ENDERFARM_MAX = 2000
 const $EnderfarmStacks = Java.tryLoadClass('com.frikinjay.mobstacker.stack.StackManager')
 const $EnderfarmAABB = Java.loadClass('net.minecraft.world.phys.AABB')
 const $EnderfarmMan = Java.loadClass('net.minecraft.world.entity.monster.EnderMan')
