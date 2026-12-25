@@ -1328,6 +1328,10 @@ hash = "1781b20756b9c2b0bd930e18bbe7cd8c66d822018d95d74b5ffbbfac19aa94ff"
 metafile = true
 
 [[files]]
+file = "mods/forfeit_etchedfix-1.0.0.jar"
+hash = "5e81e32314cba7de1513ea79550e5862d6c8cd95aa9385a9b5d5f747802bdde5"
+
+[[files]]
 file = "mods/fragmentum.pw.toml"
 hash = "54eed6cea4cc28e8859b7b4ed926b88cbf1e156e54af6936379712e5ef3222f9"
 metafile = true
