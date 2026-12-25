@@ -8,7 +8,7 @@ const ENDERFARM = { dim: 'minecraft:the_end', x: 274, y: 44, z: 16, r: 48 }
 NativeEvents.onEvent('net.neoforged.neoforge.event.entity.living.LivingIncomingDamageEvent', event => {
   const e = event.entity
   if (String(e.type) !== 'minecraft:enderman') return
-  const src = event.source.entity
+  const src = event.source.getActual()   // KubeJS's name for DamageSource.getEntity(); .entity is undefined here
   if (!src || !src.isPlayer()) return
   if (String(e.level.dimension) !== ENDERFARM.dim) return
   const dx = e.x - ENDERFARM.x, dy = e.y - ENDERFARM.y, dz = e.z - ENDERFARM.z
@@ -46,6 +46,7 @@ function enderfarmFlush() {
   const pay = enderfarmLoot
   enderfarmLoot = null
   if (!pay) return
+  console.info('[enderfarm] stack kill paid out: ' + pay.items.reduce((n, st) => n + st.getCount(), 0) + ' items, ' + pay.xp + ' XP')
   pay.items.forEach(st => {
     const pile = st.getMaxStackSize() > 1 ? 64 : 1
     while (!st.isEmpty()) {
@@ -80,7 +81,7 @@ if ($EnderfarmStacks) {
     const e = event.entity
     if (enderfarmPaying || String(e.type) !== 'minecraft:enderman') return
     const src = event.source
-    if (!src.entity || !src.entity.isPlayer()) return
+    if (!src.getActual() || !src.getActual().isPlayer()) return
     if (String(e.level.dimension) !== ENDERFARM.dim || !enderfarmInside(e)) return
     const size = $EnderfarmStacks.getStackSize(e)
     if (size <= ENDERFARM_WAVE || event.getNewDamage() < e.getHealth() + e.getAbsorptionAmount()) return
