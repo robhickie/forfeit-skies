@@ -126,6 +126,9 @@ if ($EnderfarmStacks) {
         job.left -= n
         e.spawn()
         e.attack(job.source, 100000)
+        // No corpses: drops and XP are out already, and a client still draws the eyes and name of an invisible one.
+        // One that survives becomes a normal enderman again instead of an invisible one that keeps collecting others.
+        if (e.isAlive()) { e.setInvisible(false); e.setSilent(false) } else e.discard()
       }
     } catch (err) {
       console.error('[enderfarm] kill wave failed, ' + job.left + ' endermen not paid out: ' + err)

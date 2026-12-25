@@ -367,7 +367,7 @@ hash = "92d90f96257d7a2e0ca67ef243e45a0c79cb5ed97d1d70b22b68642948e3a23f"
 
 [[files]]
 file = "kubejs/server_scripts/forfeit_enderfarm.js"
-hash = "0ae21867c97c112a5bf42535c63d28727634e872bab5fbe4856b96be550acb85"
+hash = "781d73ec903d3221e0d974a8cd372ae6fe5804cc7a973e859e173c39c7b703c7"
 
 [[files]]
 file = "kubejs/server_scripts/forfeit_flight.js"
