@@ -5,7 +5,7 @@
 // wake: give the mobs their AI back (the End spawners have the Rune of Stupor). MobStacker never stacks mobs without
 // AI. The base farm keeps them without AI, so witches don't throw potions, and is stacked by mobfarmStack() instead.
 // Farms without wake also: strip ordinary gear and turn babies away (only identical adults stack, and nearly every
-// skeleton and piglin spawns with different gear), and ignore cramming damage (it killed whole stacks in one tick).
+// skeleton and piglin spawns with different gear).
 // max: spawning pauses at this many mobs in total, stacks counted in full.
 const MOBFARMS = [
   { name: 'enderfarm', dim: 'minecraft:the_end', x: 274, y: 44, z: 16, r: 48, max: 2000, wake: true, mobs: ['minecraft:enderman'] },
@@ -31,7 +31,6 @@ function mobfarmOf(e) {
 NativeEvents.onEvent('net.neoforged.neoforge.event.entity.living.LivingIncomingDamageEvent', event => {
   const f = mobfarmOf(event.entity)
   if (!f) return
-  if (!f.wake && String(event.source.getType()) === 'cramming') { event.setCanceled(true); return }
   const src = event.source.getActual()   // KubeJS's name for DamageSource.getEntity(); .entity is undefined here
   if (src && src.isPlayer()) event.entity.invulnerableTime = 0
 })
