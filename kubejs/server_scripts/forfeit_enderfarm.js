@@ -35,7 +35,7 @@ function enderfarmInside(e) {
 // One tick with 400 deaths froze the server ~0.5 s (2026-12-25 profile: XP orbs, item entities and every mod's drop
 // hooks, 400 times). So the killing blow takes ENDERFARM_WAVE of the stack and the rest die in waves, one per tick, by
 // the same player and weapon. Drops and XP are collected and come out together at the end, in full piles.
-const ENDERFARM_WAVE = 25
+const ENDERFARM_WAVE = 12   // one enderman costs ~1.5 ms with a heavily enchanted sword
 const $EnderfarmStack = Java.loadClass('net.minecraft.world.item.ItemStack')
 const $EnderfarmItem = Java.loadClass('net.minecraft.world.entity.item.ItemEntity')
 const $EnderfarmOrb = Java.loadClass('net.minecraft.world.entity.ExperienceOrb')
