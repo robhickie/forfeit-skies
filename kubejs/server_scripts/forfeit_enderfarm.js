@@ -18,13 +18,15 @@ MOBFARMS.forEach(f => {
   f.piles = []     // piles of loot still to drop: { level, x, y, z, stack }
 })
 
+function mobfarmInside(f, e) {
+  if (String(e.level.dimension) !== f.dim) return false
+  const dx = e.x - f.x, dy = e.y - f.y, dz = e.z - f.z
+  return dx * dx + dy * dy + dz * dz <= f.r * f.r
+}
+
 function mobfarmOf(e) {
   const type = String(e.type)
-  return MOBFARMS.find(f => {
-    if (f.mobs.indexOf(type) < 0 || String(e.level.dimension) !== f.dim) return false
-    const dx = e.x - f.x, dy = e.y - f.y, dz = e.z - f.z
-    return dx * dx + dy * dy + dz * dz <= f.r * f.r
-  })
+  return MOBFARMS.find(f => f.mobs.indexOf(type) >= 0 && mobfarmInside(f, e))
 }
 
 // Cramming damage hits the mobs every tick and keeps them in hit-immunity, so player hits got blocked. A player hit
@@ -60,8 +62,8 @@ const MOBFARM_PILES = 15
 function mobfarmFlush(f) {
   const pay = f.loot
   f.loot = null
-  if (!pay) return
-  console.info('[' + f.name + '] stack kill paid out: ' + pay.items.reduce((n, st) => n + st.getCount(), 0) + ' items, ' + pay.xp + ' XP')
+  if (!pay || (pay.items.length === 0 && pay.xp <= 0)) return
+  if (pay.big) console.info('[' + f.name + '] stack kill paid out: ' + pay.items.reduce((n, st) => n + st.getCount(), 0) + ' items, ' + pay.xp + ' XP')
   pay.items.forEach(st => {
     const pile = st.getMaxStackSize() > 1 ? 64 : 1
     while (!st.isEmpty()) {
@@ -137,10 +139,13 @@ function mobfarmWave(f) {
       e.setPos(job.x, job.y, job.z)
       e.setSilent(true)
       e.setInvisible(true)
-      $MobfarmStacks.setStackSize(e, n)
       mobfarmPaying = true
       job.left -= n
       e.spawn()
+      // The size comes after spawning: mods hand out armour as a mob joins, and MobStacker splits a stack when its gear
+      // changes, which left groups of 3 alive (2026-12-25).
+      if (!f.wake) mobfarmStrip(e)
+      $MobfarmStacks.setStackSize(e, n)
       e.attack(job.source, 100000)
       // No corpses: drops and XP are out already, and a client still draws the eyes and name of an invisible one.
       // One that survives becomes a normal mob again instead of an invisible one that keeps collecting others.
@@ -161,6 +166,7 @@ if ($MobfarmStacks) {
       if (event.server.tickCount % 20 == 0) mobfarmCount(f, event.server)   // once a second, so a kill makes room straight away
       if (f.piles.length > 0) mobfarmDrop(f)
       if (f.jobs.length > 0) mobfarmKill(f)
+      else if (f.loot) mobfarmFlush(f)   // only small stacks died: they have no waves to wait for
     })
   })
 
@@ -183,9 +189,11 @@ if ($MobfarmStacks) {
     if (!f) return
     const by = String(src.getType())
     if (by === 'genericKill' || by === 'outOfWorld') return   // /kill and the void: MobStacker removes the stack itself
+    if (event.getNewDamage() < e.getHealth() + e.getAbsorptionAmount()) return
+    if (!f.loot) f.loot = { level: e.level, x: e.x, y: e.y, z: e.z, pos: e.position(), items: [], xp: 0, big: false }
     const size = $MobfarmStacks.getStackSize(e)
-    if (size <= MOBFARM_WAVE || event.getNewDamage() < e.getHealth() + e.getAbsorptionAmount()) return
-    if (!f.loot) f.loot = { level: e.level, x: e.x, y: e.y, z: e.z, pos: e.position(), items: [], xp: 0 }
+    if (size <= MOBFARM_WAVE) return   // MobStacker pays these out at once
+    f.loot.big = true
     if (!src.getActual() || !src.getActual().isPlayer()) console.info('[' + f.name + '] stack of ' + size + ' ' + String(e.type) + ' killed by ' + by + ', not a player')
     $MobfarmStacks.setStackSize(e, 1)
     f.jobs.push({ type: String(e.type), level: e.level, x: e.x, y: e.y, z: e.z, source: src, left: size - 1, hit: e })
@@ -208,4 +216,19 @@ if ($MobfarmStacks) {
     f.loot.xp += event.getDroppedExperience()
     event.setDroppedExperience(0)
   })
+
+  // Knowledge of the Ages turns drops into XP orbs that it puts in the world itself, several per wave, so the XP lay
+  // around in many orbs (2026-12-25). While a kill is being paid out they join the one payout instead.
+  EntityEvents.spawned('minecraft:experience_orb', event => {
+    const orb = event.entity
+    const f = MOBFARMS.find(o => o.loot && mobfarmInside(o, orb))
+    if (!f) return
+    f.loot.xp += orb.getValue()
+    event.cancel()
+  })
 }
+
+// Born in Chaos: 15% of zombie deaths (zombified piglins count) leave a live Corpse Maggot. Not in the farms.
+EntityEvents.spawned('born_in_chaos_v1:maggot', event => {
+  if (MOBFARMS.some(f => mobfarmInside(f, event.entity))) event.cancel()
+})
