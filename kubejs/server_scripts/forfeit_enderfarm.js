@@ -1,15 +1,19 @@
-// Rob's two mob farms. Everything here only touches the listed mobs inside the listed areas.
+// The mob farms (two of Rob's, one of Barry's). Everything here only touches the listed mobs inside the listed areas.
 //  end:  enderman farm in the End (spawners around 274 44 16, set up 2026-12-20)
 //  base: witch / wither skeleton / zombified piglin farm at his base (spawners 273-275 266 1328-1330, belts y 261,
 //        pit y 257, added 2026-12-25)
+//  barry: Barry's blaze / zombified piglin / vindicator / wither skeleton / witch farm (spawners 918-919 35 1190-1192,
+//        belts y 31, kill slot 924 30 1190-1192, added 2026-12-26)
 // wake: give the mobs their AI back (the End spawners have the Rune of Stupor). MobStacker never stacks mobs without
 // AI. The base farm keeps them without AI, so witches don't throw potions, and is stacked by mobfarmStack() instead.
 // Farms without wake also: strip ordinary gear and turn babies away (only identical adults stack, and nearly every
 // skeleton and piglin spawns with different gear).
-// max: spawning pauses at this many mobs in total, stacks counted in full.
+// max: spawning pauses at this many mobs in total, stacks counted in full. Barry's is lower because his spawners have
+// Echoing 3: every mob drops 4x the loot and XP.
 const MOBFARMS = [
   { name: 'enderfarm', dim: 'minecraft:the_end', x: 274, y: 44, z: 16, r: 48, max: 2000, wake: true, mobs: ['minecraft:enderman'] },
-  { name: 'basefarm', dim: 'minecraft:overworld', x: 274, y: 262, z: 1326, r: 20, max: 2000, wake: false, mobs: ['minecraft:witch', 'minecraft:wither_skeleton', 'minecraft:zombified_piglin'] }
+  { name: 'basefarm', dim: 'minecraft:overworld', x: 274, y: 262, z: 1326, r: 20, max: 2000, wake: false, mobs: ['minecraft:witch', 'minecraft:wither_skeleton', 'minecraft:zombified_piglin'] },
+  { name: 'barryfarm', dim: 'minecraft:overworld', x: 921, y: 32, z: 1191, r: 14, max: 1000, wake: false, mobs: ['minecraft:blaze', 'minecraft:zombified_piglin', 'minecraft:vindicator', 'minecraft:wither_skeleton', 'minecraft:witch'] }
 ]
 MOBFARMS.forEach(f => {
   f.total = 0
@@ -58,6 +62,8 @@ let mobfarmPaying = false
 const MOBFARM_WAVE = 4
 const MOBFARM_MS = 12      // a full tick is 50 ms and the rest of the server needs ~30
 const MOBFARM_PILES = 15
+// Apothic Spawners' Echoing (extra loot and XP) is a number on each spawned mob; the wave mobs have to get it too.
+const MOBFARM_ECHO = 'apothic_spawners:echoing'
 
 function mobfarmFlush(f) {
   const pay = f.loot
@@ -139,6 +145,7 @@ function mobfarmWave(f) {
       e.setPos(job.x, job.y, job.z)
       e.setSilent(true)
       e.setInvisible(true)
+      if (job.echo > 0) e.persistentData.putInt(MOBFARM_ECHO, job.echo)
       mobfarmPaying = true
       job.left -= n
       e.spawn()
@@ -196,7 +203,7 @@ if ($MobfarmStacks) {
     f.loot.big = true
     if (!src.getActual() || !src.getActual().isPlayer()) console.info('[' + f.name + '] stack of ' + size + ' ' + String(e.type) + ' killed by ' + by + ', not a player')
     $MobfarmStacks.setStackSize(e, 1)
-    f.jobs.push({ type: String(e.type), level: e.level, x: e.x, y: e.y, z: e.z, source: src, left: size - 1, hit: e })
+    f.jobs.push({ type: String(e.type), level: e.level, x: e.x, y: e.y, z: e.z, source: src, left: size - 1, hit: e, echo: e.persistentData.getInt(MOBFARM_ECHO) })
   })
 
   NativeEvents.onEvent('lowest', 'net.neoforged.neoforge.event.entity.living.LivingDropsEvent', event => {
