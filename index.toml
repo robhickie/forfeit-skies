@@ -366,6 +366,10 @@ file = "kubejs/server_scripts/forfeit_cosgrave.js"
 hash = "92d90f96257d7a2e0ca67ef243e45a0c79cb5ed97d1d70b22b68642948e3a23f"
 
 [[files]]
+file = "kubejs/server_scripts/forfeit_dummy.js"
+hash = "09d92199cf06cf8f923578a0f313ab247422a05cc59349826a115bd6b4fdefd7"
+
+[[files]]
 file = "kubejs/server_scripts/forfeit_enderfarm.js"
 hash = "efc77a166aac2bd3783e412df234b61925c45251f2b3eb1b498cb9a3b5eb3569"
 
@@ -1818,6 +1822,11 @@ metafile = true
 [[files]]
 file = "mods/miners-delight.pw.toml"
 hash = "13481133d139f134bd3407983e29f86df835ff66bacb013d9d43e14f155241f4"
+metafile = true
+
+[[files]]
+file = "mods/mmmmmmmmmmmm.pw.toml"
+hash = "616a78e83977651454abca863e6ec9766ea4ce8d559269cd4a7d9aa8bf0223aa"
 metafile = true
 
 [[files]]
