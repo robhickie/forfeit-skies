@@ -10,7 +10,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "$(l)AmbientSounds$() $(7)(your game only)$()$(br)#listentonature$(br2)$(l)AppleSkin$()$(br)Food/hunger-related HUD improvements"
+      "text": "$(l)AppleSkin$()$(br)Food/hunger-related HUD improvements"
     },
     {
       "type": "patchouli:text",
@@ -62,7 +62,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "$(l)Sound Physics Remastered$()$(br)Provides realistic sound attenuation, reverberation, and absorption through blocks.$(br2)$(l)StateObserver$()$(br)"
+      "text": "$(l)StateObserver$()$(br)"
     },
     {
       "type": "patchouli:text",

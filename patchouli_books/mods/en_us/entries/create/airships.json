@@ -6,7 +6,7 @@
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "$(l)Create Aeronautics$()$(br)Build working airships, planes and cars out of any blocks.$(br2)$(l)Aeronautics Wind Sound$() $(7)(your game only)$()$(br)Allows you to hear the sound of wind while riding an Aeronautics vehicle, with the…"
+      "text": "$(l)Create Aeronautics$()$(br)Build working airships, planes and cars out of any blocks."
     },
     {
       "type": "patchouli:text",

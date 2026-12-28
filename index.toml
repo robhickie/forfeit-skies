@@ -497,11 +497,6 @@ hash = "6b37b225f1a92bc9da4152e35b49dd89667a00698fa26beebde6784947511cbc"
 metafile = true
 
 [[files]]
-file = "mods/aeronautics-wind-sound.pw.toml"
-hash = "980a23bd1d06f53cf9c912293cf0a9233c06c729d586c4e38fab26b6f4c125b7"
-metafile = true
-
-[[files]]
 file = "mods/aether.pw.toml"
 hash = "cc3f6e6e8f1838d16e47cce9241e32176279673efb1438ff4451ccffa9579b14"
 metafile = true
@@ -534,11 +529,6 @@ metafile = true
 [[files]]
 file = "mods/alshanexs-familiars.pw.toml"
 hash = "e4b1fbdd7e88dda5b637f52c3c42cf3f924893fc80d6ae5c862d71ffb76f1423"
-metafile = true
-
-[[files]]
-file = "mods/ambientsounds.pw.toml"
-hash = "eacf1448a13b8df46bcb39e78ad164be69c4b199269255da6df38768bbe48c30"
 metafile = true
 
 [[files]]
@@ -1119,11 +1109,6 @@ metafile = true
 [[files]]
 file = "mods/createbetterfps.pw.toml"
 hash = "b48d7a05a72aafa2cf84933cbfe89777e7d64d73c919380a6ae1984f15192736"
-metafile = true
-
-[[files]]
-file = "mods/creativecore.pw.toml"
-hash = "928ff43562ac66871ebfbf2085c2bbd6a81a4c7d80a8a5ce69f3529f3efb6911"
 metafile = true
 
 [[files]]
@@ -2160,11 +2145,6 @@ hash = "76cf162916f182e4cf247e713b8054458337ca661886b47ccb470008c8bb1ed6"
 metafile = true
 
 [[files]]
-file = "mods/sound-physics-remastered.pw.toml"
-hash = "63eeeb6266ee35ddc518c48ff10e46918e9f947ff484c73c40b529aeb0e985ee"
-metafile = true
-
-[[files]]
 file = "mods/spark.pw.toml"
 hash = "593fa7b30ab016aa45be07bd6bef3a9f160ed0f24689850d60bf84995d69b843"
 metafile = true
@@ -2439,7 +2419,7 @@ hash = "10f59d93ccfac115897648932be4081c1c2814ea71a43ebeae2b5e6576b9d96c"
 
 [[files]]
 file = "patchouli_books/mods/en_us/entries/create/airships.json"
-hash = "074884cbc5e7a9ec1f2330ec47b2bf14c86a184db0c08a9f6d0932b18cb80db1"
+hash = "83297ca703d8cc383c98b4b5ff0397132203c75ce086f4f3f3878794642211e0"
 
 [[files]]
 file = "patchouli_books/mods/en_us/entries/create/big_cannons.json"
@@ -2499,7 +2479,7 @@ hash = "cdce4f10204159169c188f8cd66ad69d0cfad400887d8fe9bd43d9d55299ed04"
 
 [[files]]
 file = "patchouli_books/mods/en_us/entries/qol/more_qol.json"
-hash = "0dad08baa1aa2dc02803d4422b0091414613eab0bddeb04a06a254bf42eb4288"
+hash = "1771ba84e980d1386cd9c4c3b110b8aadd401b54a7cd845e476d6e6f0e32586c"
 
 [[files]]
 file = "patchouli_books/mods/en_us/entries/qol/performance.json"
