@@ -1,0 +1,6 @@
+{
+  "size": 1,
+  "order": 212,
+  "icon": "forfeit:slot/empty_ender_bag_slot",
+  "validators": ["curios:tag"]
+}

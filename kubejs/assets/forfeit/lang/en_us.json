@@ -2,5 +2,7 @@
   "curios.identifier.fuel_tank": "Fuel Tank",
   "curios.modifiers.fuel_tank": "When worn as Fuel Tank:",
   "curios.identifier.backtank": "Backtank",
-  "curios.modifiers.backtank": "When worn as Backtank:"
+  "curios.modifiers.backtank": "When worn as Backtank:",
+  "curios.identifier.ender_bag": "Ender Bag",
+  "curios.modifiers.ender_bag": "When worn as Ender Bag:"
 }

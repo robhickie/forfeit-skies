@@ -95,7 +95,7 @@ hash = "bc3518634e691cb3bd37e8b87c7777f5009fbcbef0f9913fd928db5ad590bc6e"
 
 [[files]]
 file = "kubejs/assets/forfeit/lang/en_us.json"
-hash = "d4ebbb1b44a92bbd97895d68ea09c8027f06b0f03a61113e1a1d6336835e150e"
+hash = "427016adf4e9e524fd7d164ce66762b99f7bce837ab3cfc41e53e6bb06945db6"
 
 [[files]]
 file = "kubejs/assets/forfeit/textures/quests/badge.png"
@@ -108,6 +108,10 @@ hash = "b7168fc43ae4a9000a78a128d8edec73155d6e4d2a975faccba0344bf4aca496"
 [[files]]
 file = "kubejs/assets/forfeit/textures/slot/empty_backtank_slot.png"
 hash = "8c4dd249c27b457e7eb28777da2f457fde74c257f09a78fdbe26241b6d51ff73"
+
+[[files]]
+file = "kubejs/assets/forfeit/textures/slot/empty_ender_bag_slot.png"
+hash = "6257316cf75bc0408f6fe9af59cd2e533e9c4202cbfb0507d20ac9d5f4ad4b70"
 
 [[files]]
 file = "kubejs/assets/forfeit/textures/slot/empty_fuel_tank_slot.png"
@@ -230,6 +234,10 @@ file = "kubejs/data/curios/tags/item/backtank.json"
 hash = "5f70a4820653b44f6cc66a66526d1b5ff65ed5593ee5cb90e999c4043bb6656a"
 
 [[files]]
+file = "kubejs/data/curios/tags/item/ender_bag.json"
+hash = "a9750c79680b1e41eed695a354fcee9434e38b14a0497a88e6da17ce80aa634e"
+
+[[files]]
 file = "kubejs/data/curios/tags/item/fuel_tank.json"
 hash = "b5d4178ae0c23f80a8b223856bd0558e0ebd2aeec7d5fba35aecbc2726a9dfdb"
 
@@ -250,6 +258,10 @@ file = "kubejs/data/forfeit/curios/entities/backtank.json"
 hash = "08c4acfd4c085363a0f74a0a6af516e8525b930d7b320dbebbe3fbe5f86bca53"
 
 [[files]]
+file = "kubejs/data/forfeit/curios/entities/ender_bag.json"
+hash = "bd546fd7162bff1faa02bec62a851fb91a46a76279bd5defc540e4d95a8febf3"
+
+[[files]]
 file = "kubejs/data/forfeit/curios/entities/fuel_tank.json"
 hash = "2d0e990844918e49297faefa28ee9ae1d86fc89167deebe0fa4424f90b79307e"
 
@@ -260,6 +272,10 @@ hash = "4cb98480080c275ee635d3180283fb16aa23d2f46a5ec096fc05b4dd39e8c3ff"
 [[files]]
 file = "kubejs/data/forfeit/curios/slots/belt.json"
 hash = "087a7aae08678d50353ea52dc199e6075d8d0b170147e0b27b226e1e51ac5cc4"
+
+[[files]]
+file = "kubejs/data/forfeit/curios/slots/ender_bag.json"
+hash = "a03c50407b5dcc47026c6e6965a40b419fedd43f0b7cf34931b31e1017ea5781"
 
 [[files]]
 file = "kubejs/data/forfeit/curios/slots/fuel_tank.json"
